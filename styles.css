@@ -858,10 +858,19 @@ img {
   object-fit: contain;
 }
 
+.media-photo {
+  padding: 14px;
+  background: var(--surface-subtle);
+}
+
 .media-photo img {
-  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
 }
 
 .media-docs {

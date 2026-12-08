@@ -242,8 +242,23 @@ button {
 .hero-bio {
   margin: 18px 0 0;
   max-width: 58ch;
-  font-size: 0.98rem;
+  font-size: 0.96rem;
   color: var(--text-secondary);
+}
+
+.hero-focus {
+  margin: 14px 0 0;
+  padding-left: 14px;
+  border-left: 2px solid var(--accent);
+  max-width: 58ch;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.hero-focus strong {
+  color: var(--text);
+  font-weight: 600;
+  margin-right: 4px;
 }
 
 .hero-actions {

@@ -13,7 +13,10 @@
       "hero.title": "Kadir Önay",
       "hero.subtitle": "Power electronics, BLDC motor drives, and embedded systems.",
       "hero.bio":
-        "Undergraduate engineering student at Eskişehir Osmangazi University. I design hardware from schematic and PCB layout through C/C++ firmware to bench and track testing—including a 72 V / 100 A EV inverter raced at Shell Eco-marathon Europe, standalone ESP32 units, and patented piezoelectric wheel prototypes.",
+        "Electrical & Electronics Engineering student at Eskişehir Osmangazi University. I work across schematic design, PCB layout, STM32/ESP32 C/C++ firmware, and bench-to-track testing—from a 72 V / 100 A BLDC motor driver raced at Shell Eco-marathon Europe to industrial PLC panels and patented piezoelectric wheel prototypes.",
+      "hero.focusLabel": "Where I'm heading:",
+      "hero.focusText":
+        "Focusing my career on power electronics, electric vehicle motor drives, and embedded hardware/firmware design—continuing to grow in inverter design, closed-loop motor control (FOC), and hardware reliability under real operating conditions.",
       "hero.ctaWork": "View Projects",
       "hero.ctaPdf": "Portfolio PDF ↓",
       "hero.caption": "Silesia Ring, Poland · Shell Eco-marathon Europe 2026",
@@ -138,7 +141,10 @@
       "hero.title": "Kadir Önay",
       "hero.subtitle": "Güç elektroniği, BLDC motor sürücüler ve gömülü sistemler.",
       "hero.bio":
-        "Eskişehir Osmangazi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Şema ve PCB tasarımından C/C++ gömülü yazılıma, tezgah ve pist doğrulamasına kadar uçtan uca donanım geliştiriyorum—Shell Eco-marathon Europe'ta piste çıkan 72 V / 100 A EV inverteri, bağımsız ESP32 kartları ve patentli piezoelektrik tekerlek prototipleri dahil.",
+        "Eskişehir Osmangazi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Şematik ve PCB tasarımından STM32/ESP32 C/C++ yazılımına, tezgah ve pist testlerine kadar çalışıyorum—Shell Eco-marathon Europe'ta piste çıkan 72 V / 100 A BLDC motor sürücüden endüstriyel PLC panolarına ve patentli piezoelektrik tekerlek prototiplerine kadar.",
+      "hero.focusLabel": "Gelişmek istediğim alan:",
+      "hero.focusText":
+        "Kariyerimi güç elektroniği, elektrikli araç motor sürücüleri ve gömülü donanım/yazılım tasarımı üzerine kuruyorum; özellikle inverter tasarımı, kapalı çevrim motor kontrolü (FOC) ve gerçek saha koşullarında güvenilir donanım geliştirme konularında derinleşmek istiyorum.",
       "hero.ctaWork": "Projeleri İncele",
       "hero.ctaPdf": "Portfolyo PDF ↓",
       "hero.caption": "Silesia Ring, Polonya · Shell Eco-marathon Europe 2026",

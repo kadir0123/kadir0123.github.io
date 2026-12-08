@@ -11,11 +11,11 @@
 
       "hero.eyebrow": "Electrical & Electronics Engineering · Eskişehir, Türkiye",
       "hero.title": "Kadir Önay",
-      "hero.subtitle": "Power Electronics, Motor Drives & Embedded Systems",
+      "hero.subtitle": "Power Electronics & Embedded Systems Engineer",
       "hero.bio":
-        "Electrical & Electronics Engineering student at Eskişehir Osmangazi University. I build hardware from schematic and PCB layout to C/C++ firmware, including a 72 V / 100 A EV motor driver raced at Shell Eco-marathon Europe, custom ESP32 boards, and patented piezoelectric wheel prototypes.",
+        "Electrical and Electronics Engineering senior targeting Power Electronics Engineer and Embedded Systems Engineer roles, focusing on motor control, STM32/ESP32 firmware, and PCB design. Delivered a 20% EV energy efficiency gain, 1 registered utility model, 1 patent application, Piaroute ($5,000 AWS credits), 3rd place at Teknofest 2025, and Shell Eco-marathon Europe 2026 track completion (37.86 km/kWh).",
       "hero.goal":
-        "I am focusing on high-power inverter hardware, closed-loop motor control (FOC), and reliable embedded systems built for real-world operating conditions.",
+        "Focus areas: Power electronics, embedded systems, and motor control applications for EV and industrial drives.",
       "hero.ctaWork": "View Projects",
       "hero.ctaPdf": "Portfolio PDF ↓",
       "hero.caption": "Silesia Ring, Poland · Shell Eco-marathon Europe 2026",
@@ -138,11 +138,11 @@
 
       "hero.eyebrow": "Elektrik-Elektronik Mühendisliği · Eskişehir, Türkiye",
       "hero.title": "Kadir Önay",
-      "hero.subtitle": "Güç Elektroniği, Motor Sürücüleri ve Gömülü Sistemler",
+      "hero.subtitle": "Güç Elektroniği ve Gömülü Sistemler Mühendisi",
       "hero.bio":
-        "Eskişehir Osmangazi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Kart tasarımından gömülü C/C++ yazılımına kadar donanım projeleri geliştiriyorum; bugüne kadar Shell Eco-marathon'da piste çıkan 72 V / 100 A elektrikli araç motor sürücüsü, şirket içi üretilmiş ESP32 kartları ve patentli piezoelektrik tekerlek prototipleri üzerinde çalıştım.",
+        "Motor kontrolü, STM32/ESP32 gömülü yazılım ve PCB tasarımı odaklı; Güç Elektroniği Mühendisi ve Gömülü Sistemler Mühendisi rollerini hedefleyen Elektrik-Elektronik Mühendisliği son sınıf öğrencisiyim. Elektrikli araç enerji verimliliğinde %20 iyileştirme, 1 tescilli faydalı model, 1 patent başvurusu, Piaroute ($5.000 AWS kredisi), Teknofest 2025 Türkiye 3.'lüğü ve Shell Eco-marathon Europe 2026 pist tamamlama (37.86 km/kWh) derecelerine ulaştım.",
       "hero.goal":
-        "Özellikle yüksek güçlü inverter tasarımı, kapalı çevrim motor kontrolü (FOC) ve sahada güvenilir çalışan gömülü donanımlar üzerine uzmanlaşmayı hedefliyorum.",
+        "Odak alanları: Elektrikli araçlar ve endüstriyel sürücüler için güç elektroniği, gömülü sistemler ve motor kontrol uygulamaları.",
       "hero.ctaWork": "Projeleri İncele",
       "hero.ctaPdf": "Portfolyo PDF ↓",
       "hero.caption": "Silesia Ring, Polonya · Shell Eco-marathon Europe 2026",

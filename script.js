@@ -11,12 +11,11 @@
 
       "hero.eyebrow": "Electrical & Electronics Engineering · Eskişehir, Türkiye",
       "hero.title": "Kadir Önay",
-      "hero.subtitle": "Power electronics, BLDC motor drives, and embedded systems.",
+      "hero.subtitle": "Power Electronics, Motor Drives & Embedded Systems",
       "hero.bio":
-        "Electrical & Electronics Engineering student at Eskişehir Osmangazi University. I work across schematic design, PCB layout, STM32/ESP32 C/C++ firmware, and bench-to-track testing—from a 72 V / 100 A BLDC motor driver raced at Shell Eco-marathon Europe to industrial PLC panels and patented piezoelectric wheel prototypes.",
-      "hero.focusLabel": "Where I'm heading:",
-      "hero.focusText":
-        "Focusing my career on power electronics, electric vehicle motor drives, and embedded hardware/firmware design—continuing to grow in inverter design, closed-loop motor control (FOC), and hardware reliability under real operating conditions.",
+        "Electrical & Electronics Engineering student at Eskişehir Osmangazi University. I build hardware from schematic and PCB layout to C/C++ firmware, including a 72 V / 100 A EV motor driver raced at Shell Eco-marathon Europe, custom ESP32 boards, and patented piezoelectric wheel prototypes.",
+      "hero.goal":
+        "I am focusing on high-power inverter hardware, closed-loop motor control (FOC), and reliable embedded systems built for real-world operating conditions.",
       "hero.ctaWork": "View Projects",
       "hero.ctaPdf": "Portfolio PDF ↓",
       "hero.caption": "Silesia Ring, Poland · Shell Eco-marathon Europe 2026",
@@ -139,12 +138,11 @@
 
       "hero.eyebrow": "Elektrik-Elektronik Mühendisliği · Eskişehir, Türkiye",
       "hero.title": "Kadir Önay",
-      "hero.subtitle": "Güç elektroniği, BLDC motor sürücüler ve gömülü sistemler.",
+      "hero.subtitle": "Güç Elektroniği, Motor Sürücüleri ve Gömülü Sistemler",
       "hero.bio":
-        "Eskişehir Osmangazi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Şematik ve PCB tasarımından STM32/ESP32 C/C++ yazılımına, tezgah ve pist testlerine kadar çalışıyorum—Shell Eco-marathon Europe'ta piste çıkan 72 V / 100 A BLDC motor sürücüden endüstriyel PLC panolarına ve patentli piezoelektrik tekerlek prototiplerine kadar.",
-      "hero.focusLabel": "Gelişmek istediğim alan:",
-      "hero.focusText":
-        "Kariyerimi güç elektroniği, elektrikli araç motor sürücüleri ve gömülü donanım/yazılım tasarımı üzerine kuruyorum; özellikle inverter tasarımı, kapalı çevrim motor kontrolü (FOC) ve gerçek saha koşullarında güvenilir donanım geliştirme konularında derinleşmek istiyorum.",
+        "Eskişehir Osmangazi Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisiyim. Kart tasarımından gömülü C/C++ yazılımına kadar donanım projeleri geliştiriyorum; bugüne kadar Shell Eco-marathon'da piste çıkan 72 V / 100 A elektrikli araç motor sürücüsü, şirket içi üretilmiş ESP32 kartları ve patentli piezoelektrik tekerlek prototipleri üzerinde çalıştım.",
+      "hero.goal":
+        "Özellikle yüksek güçlü inverter tasarımı, kapalı çevrim motor kontrolü (FOC) ve sahada güvenilir çalışan gömülü donanımlar üzerine uzmanlaşmayı hedefliyorum.",
       "hero.ctaWork": "Projeleri İncele",
       "hero.ctaPdf": "Portfolyo PDF ↓",
       "hero.caption": "Silesia Ring, Polonya · Shell Eco-marathon Europe 2026",

@@ -716,7 +716,7 @@
         title: "Piaroute: Hazard-Aware Navigation & Road Anomaly App",
         meta: "Pre-Launch Platform (Waitlist Open) · $5,000 AWS Credits · 2026",
         overview:
-          "Hazard-aware navigation and road-anomaly reporting application currently in pre-launch testing (piaroute.com/waitlist), supported by $5,000 in AWS Activate credits and architected to pair with our wheel sensor hardware after R&D.",
+          "Hazard-aware navigation and road-anomaly reporting application currently in pre-launch testing (piaroute.com), supported by $5,000 in AWS Activate credits and architected to pair with our wheel sensor hardware after R&D.",
         sections: [
           {
             heading: "Navigation & Verification",
@@ -746,7 +746,7 @@
           ],
         ],
         specs: [
-          ["Status", "Pre-Launch / Open Waitlist (piaroute.com/waitlist)"],
+          ["Status", "Pre-Launch / Open Waitlist (piaroute.com)"],
           ["Cloud Credits", "$5,000 AWS Activate"],
           ["Map Engine", "OpenStreetMap Multi-Modal Routing"],
           ["Verification", "1–5 Severity Scale · 3-User Confirmation"],
@@ -757,7 +757,7 @@
         title: "Piaroute: Tehlike Farkındalıklı Navigasyon Uygulaması",
         meta: "Ön Lansman (Bekleme Listesi Açık) · $5.000 AWS Kredisi · 2026",
         overview:
-          "$5.000 AWS Activate kredisiyle desteklenen, ön lansman testindeki yol anomalisi ve güvenli rota platformu (piaroute.com/waitlist). Devam eden Ar-Ge sonrası tekerlek sensör donanımıyla entegre olacak şekilde tasarlandı.",
+          "$5.000 AWS Activate kredisiyle desteklenen, ön lansman testindeki yol anomalisi ve güvenli rota platformu (piaroute.com). Devam eden Ar-Ge sonrası tekerlek sensör donanımıyla entegre olacak şekilde tasarlandı.",
         sections: [
           {
             heading: "Rota ve Doğrulama",
@@ -787,7 +787,7 @@
           ],
         ],
         specs: [
-          ["Durum", "Ön Lansman / Bekleme Listesi (piaroute.com/waitlist)"],
+          ["Durum", "Ön Lansman / Bekleme Listesi (piaroute.com)"],
           ["Bulut Kredisi", "$5.000 AWS Activate"],
           ["Harita Motoru", "OpenStreetMap Çok Modlu Rota"],
           ["Doğrulama", "1–5 Şiddet Ölçeği · 3 Kullanıcı Onayı"],

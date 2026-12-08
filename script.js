@@ -96,7 +96,7 @@
       "p6.period": "Jan – Jun 2025",
       "p6.title": "AI-Based Accident Prevention Prototype",
       "p6.desc":
-        "Led a 3-person team building a dual-MCU (ESP32-CAM + ATmega2560) prototype combining camera inference (TensorFlow Lite, OpenCV) with ultrasonic distance sensing over UART/SPI links. Recorded 85% hazard detection accuracy across varying obstacle distances and lighting in controlled indoor runs.",
+        "Led a 3-person team building a dual-MCU (ESP32-CAM + ATmega2560) prototype combining camera input with ultrasonic distance sensing and sensor fusion over UART/SPI links. Recorded 85% hazard detection accuracy across varying obstacle distances and lighting in controlled indoor runs.",
       "p6.chipAcc": "85% Lab Accuracy",
       "exp.eyebrow": "Experience",
       "exp.title": "Internships, industrial automation, and shop-floor work.",
@@ -261,7 +261,7 @@
       "p6.period": "Oca – Haz 2025",
       "p6.title": "Yapay Zeka Tabanlı Kaza Önleme Prototipi",
       "p6.desc":
-        "3 kişilik ekiple kamera çıkarımı (TensorFlow Lite, OpenCV) ve ultrasonik mesafe ölçümünü UART/SPI üzerinden birleştiren çift MCU'lu (ESP32-CAM + ATmega2560) prototip geliştirdik. Kontrollü iç mekan testlerinde %85 engel tespit doğruluğu elde edildi.",
+        "3 kişilik ekiple kamera görüntüsü ve ultrasonik mesafe ölçümünü UART/SPI üzerinden birleştiren çift MCU'lu (ESP32-CAM + ATmega2560) sensör füzyonu prototipi geliştirdik. Kontrollü iç mekan testlerinde %85 engel tespit doğruluğu elde edildi.",
       "p6.chipAcc": "%85 Lab Doğruluğu",
       "exp.eyebrow": "Deneyim",
       "exp.title": "Stajlar, endüstriyel otomasyon ve üretim sahası.",
@@ -802,12 +802,12 @@
         title: "AI-Based Accident Prevention Prototype",
         meta: "Team Lead (3-Person Engineering Team) · Jan – Jun 2025",
         overview:
-          "Led a 3-person team building a dual-MCU (ESP32-CAM + ATmega2560) prototype combining edge vision inference, ultrasonic ranging, and sensor fusion for obstacle detection.",
+          "Led a 3-person team building a dual-MCU (ESP32-CAM + ATmega2560) prototype combining camera input, ultrasonic ranging, and sensor fusion for obstacle detection.",
         sections: [
           {
             heading: "Dual-MCU Architecture",
             items: [
-              "Split compute between ESP32-CAM running edge vision/ML (TensorFlow Lite & OpenCV) and ATmega2560 handling real-time ultrasonic distance sensing and actuation.",
+              "Split compute between ESP32-CAM handling visual capture/processing and ATmega2560 handling real-time ultrasonic distance sensing and actuation.",
               "Implemented UART/SPI inter-MCU links structured for modular integration with vehicle control buses.",
             ],
           },
@@ -823,7 +823,7 @@
         tradeoffs: [
           [
             "Why split into two MCUs instead of running everything on ESP32?",
-            "Camera capture and TensorFlow Lite inference introduce variable frame latency. Offloading ultrasonic echo timing and motor/brake actuation to ATmega2560 over UART/SPI guaranteed deterministic proximity response.",
+            "Camera capture and onboard frame processing introduce variable frame latency. Offloading ultrasonic echo timing and motor/brake actuation to ATmega2560 over UART/SPI guaranteed deterministic proximity response.",
           ],
           [
             "Reducing lighting false positives via sensor fusion",
@@ -834,7 +834,7 @@
           ["Role", "Team Lead (3-Person Engineering Team)"],
           ["Microcontrollers", "ESP32-CAM + ATmega2560"],
           ["Inter-MCU Links", "UART / SPI · Modular Bus Interface"],
-          ["Edge Vision", "TensorFlow Lite · OpenCV · Sensor Fusion"],
+          ["Sensing & Fusion", "ESP32-CAM · Ultrasonic · Sensor Fusion"],
           ["Accuracy", "85% Hazard Detection (Controlled Indoor Runs)"],
         ],
       },
@@ -847,7 +847,7 @@
           {
             heading: "Çift MCU Mimarisi",
             items: [
-              "Uç görüntü işleme/ML çıkarımı (TensorFlow Lite & OpenCV) ESP32-CAM üzerinde, gerçek zamanlı ultrasonik ölçüm ve sürüş I/O yönetimi ATmega2560 üzerinde ayrıştırıldı.",
+              "Kamera görüntüsü yakalama/işleme ESP32-CAM üzerinde, gerçek zamanlı ultrasonik ölçüm ve sürüş I/O yönetimi ATmega2560 üzerinde ayrıştırıldı.",
               "Araç kontrol veriyollarına modüler entegrasyona uygun UART/SPI mikrodenetleyici haberleşmesi kuruldu.",
             ],
           },
@@ -863,7 +863,7 @@
         tradeoffs: [
           [
             "Neden tek ESP32 yerine çift mikrodenetleyici?",
-            "Kamera kare yakalama ve TFLite çıkarımı değişken gecikme oluşturur. Ultrasonik mesafe zamanlaması ile motor/fren kontrolünü UART/SPI üzerinden ATmega2560'a ayırmak deterministik tepki sağladı.",
+            "Kamera kare yakalama ve yerleşik görüntü işleme değişken gecikme oluşturur. Ultrasonik mesafe zamanlaması ile motor/fren kontrolünü UART/SPI üzerinden ATmega2560'a ayırmak deterministik tepki sağladı.",
           ],
           [
             "Sensör füzyonu ile ışık kaynaklı yanlış alarmları azaltma",
@@ -874,7 +874,7 @@
           ["Rol", "Takım Lideri (3 Kişilik Ekip)"],
           ["Mikrodenetleyiciler", "ESP32-CAM + ATmega2560"],
           ["MCU Haberleşmesi", "UART / SPI · Modüler Arayüz"],
-          ["Uç Görüntü İşleme", "TensorFlow Lite · OpenCV · Sensör Füzyonu"],
+          ["Algılama ve Füzyon", "ESP32-CAM · Ultrasonik · Sensör Füzyonu"],
           ["Doğruluk", "%85 Tehlike Algılama (Kontrollü Lab Testleri)"],
         ],
       },

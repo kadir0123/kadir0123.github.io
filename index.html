@@ -3,999 +3,631 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kadir Önay — Power Electronics & Embedded Systems</title>
-  <meta name="description" content="Technical portfolio of Kadir Önay, Electrical & Electronics Engineering student specializing in 72 V BLDC motor drives, STM32/ESP32 firmware, PCB design, and industrial automation.">
+  <title>Kadir Önay — Power Electronics &amp; Embedded Systems</title>
+  <meta name="description" content="Kadir Önay — Electrical & Electronics Engineering student specializing in 72 V BLDC motor drives, STM32/ESP32 firmware, PCB design, and industrial PLC automation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-  <!-- Top Navigation -->
+  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
         <span class="brand-name">Kadir Önay</span>
-        <span class="brand-meta">EEE · ESOGÜ</span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#projects" data-i18n="nav.projects">Projects</a>
-        <a href="#skills" data-i18n="nav.skills">Capabilities</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work" data-i18n="nav.work">Work</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
-        <a href="#ip" data-i18n="nav.ip">IP &amp; Research</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#research" data-i18n="nav.research">IP &amp; Education</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
-      <div class="header-controls">
-        <button type="button" class="ctrl-btn" id="langToggle" aria-label="Switch language">
-          <span data-lang-opt="en" class="is-active">EN</span><span class="sep">/</span><span data-lang-opt="tr">TR</span>
+      <div class="header-actions">
+        <button type="button" class="pill-btn lang-btn" id="langToggle" aria-label="Switch language">
+          <span data-lang-opt="en" class="is-active">EN</span>
+          <span class="divider">/</span>
+          <span data-lang-opt="tr">TR</span>
         </button>
-        <button type="button" class="ctrl-btn" id="themeToggle" aria-label="Toggle color theme" data-i18n="ctrl.themeDark">
-          Dark
+        <button type="button" class="pill-btn icon-btn" id="themeToggle" aria-label="Toggle color theme">
+          <span id="themeIcon" aria-hidden="true">☾</span>
         </button>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Masthead / Engineering Profile -->
-    <section id="top" class="masthead">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
       <div class="container">
-        <div class="masthead-grid">
-          <div class="masthead-intro">
-            <p class="eyebrow" data-i18n="hero.eyebrow">ELECTRICAL &amp; ELECTRONICS ENGINEERING · 2021–2026</p>
-            <h1 class="display-title" data-i18n="hero.title">Power electronics, motor drives, and embedded firmware.</h1>
-            <p class="lead" data-i18n="hero.lead">
-              Electrical and Electronics Engineering student at Eskişehir Osmangazi University. My work centers on taking hardware from schematic capture and PCB layout through C/C++ firmware to bench and track testing—including a 72 V / 100 A 3-phase BLDC motor driver, standalone ESP32 boards, piezoelectric energy-harvesting wheels, and PLC commissioning across 20+ industrial machines.
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker" data-i18n="hero.kicker">Electrical &amp; Electronics Engineering · Eskişehir, Türkiye</p>
+            <h1 class="hero-title" data-i18n="hero.title">Power electronics, motor drives, and embedded systems.</h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              I'm Kadir Önay, an Electrical &amp; Electronics Engineering student at ESOGÜ. I design hardware from schematic and PCB layout through C/C++ firmware to bench and track validation—including a 72 V / 100 A BLDC inverter raced at Shell Eco-marathon Europe, standalone ESP32 boards, and patented piezoelectric wheel prototypes.
             </p>
-            <div class="intro-links">
-              <a href="mailto:onaykadir99@gmail.com" class="text-link">onaykadir99@gmail.com</a>
-              <span class="dot-sep" aria-hidden="true">/</span>
-              <a href="https://github.com/kadir0123" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
-              <span class="dot-sep" aria-hidden="true">/</span>
-              <a href="https://linkedin.com/in/kadironay1" target="_blank" rel="noopener noreferrer" class="text-link">LinkedIn ↗</a>
+
+            <div class="hero-cta">
+              <a href="#work" class="btn btn-primary" data-i18n="hero.ctaWork">Explore projects</a>
+              <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Get in touch</a>
+            </div>
+
+            <div class="hero-links">
+              <a href="https://github.com/kadir0123" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://linkedin.com/in/kadironay1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="mailto:onaykadir99@gmail.com">onaykadir99@gmail.com</a>
             </div>
           </div>
 
-          <!-- Datasheet-style Title Block -->
-          <aside class="title-block" aria-label="Profile specifications">
-            <div class="tb-header">
-              <span class="mono-label" data-i18n="tb.doc">PORTFOLIO SPEC SHEET</span>
-              <span class="mono-label">REV 2026</span>
-            </div>
-            <dl class="tb-list">
-              <div class="tb-row">
-                <dt data-i18n="tb.degreeLabel">Degree</dt>
-                <dd data-i18n="tb.degreeVal">B.Sc. EEE, ESOGÜ (Exp. Jun 2027)</dd>
-              </div>
-              <div class="tb-row">
-                <dt data-i18n="tb.locationLabel">Base</dt>
-                <dd>Eskişehir, Türkiye</dd>
-              </div>
-              <div class="tb-row">
-                <dt data-i18n="tb.focusLabel">Focus</dt>
-                <dd data-i18n="tb.focusVal">BLDC Drives · STM32/ESP32 · PCB · PLC</dd>
-              </div>
-              <div class="tb-row">
-                <dt data-i18n="tb.ipLabel">IP Record</dt>
-                <dd data-i18n="tb.ipVal">Utility Model TR 2025 000143 Y + Patent App</dd>
-              </div>
-              <div class="tb-row">
-                <dt data-i18n="tb.phoneLabel">Phone</dt>
-                <dd><a href="tel:+905071345933">+90 507 134 5933</a></dd>
-              </div>
-            </dl>
-          </aside>
+          <!-- Real Visual Hero Collage -->
+          <div class="hero-visual">
+            <figure class="hero-photo-main">
+              <img
+                src="assets/images/silesia-inspection.jpg"
+                alt="Kadir Önay at Silesia Ring, Poland after passing Shell Eco-marathon Europe 2026 technical inspection"
+                class="zoomable-img"
+                data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026."
+                data-caption-tr="Silesia Ring, Polonya'da teknik kontrol geçildi — Shell Eco-marathon Europe 2026."
+              >
+              <figcaption data-i18n="hero.capTrack">Silesia Ring, Poland · Shell Eco-marathon '26</figcaption>
+            </figure>
+
+            <figure class="hero-photo-inset">
+              <img
+                src="assets/images/ev-pcb-top.png"
+                alt="72 V / 100 A 3-phase BLDC motor driver PCB 3D render designed by Kadir Önay"
+                class="zoomable-img"
+                data-caption-en="72 V / 100 A 3-Phase BLDC Motor Driver PCB — STM32F103C8T6, flyback SMPS, and FOC sensing."
+                data-caption-tr="72 V / 100 A 3 Fazlı BLDC Motor Sürücü PCB — STM32F103C8T6, flyback SMPS ve FOC algılama."
+              >
+              <figcaption data-i18n="hero.capPcb">72 V / 100 A BLDC Inverter PCB</figcaption>
+            </figure>
+          </div>
         </div>
 
-        <!-- Key Numbers Strip -->
-        <div class="metrics-strip" role="list">
-          <div class="metric-item" role="listitem">
-            <span class="metric-val">72 V / 100 A</span>
-            <span class="metric-desc" data-i18n="metrics.bldc">3-phase BLDC driver, 20 kHz PWM, IRF4668</span>
+        <!-- Highlights Strip -->
+        <div class="highlights-bar">
+          <div class="highlight-card">
+            <span class="hl-value">72 V / 100 A</span>
+            <span class="hl-label" data-i18n="hl.bldc">Custom 3-phase BLDC driver, 20 kHz FOC</span>
           </div>
-          <div class="metric-item" role="listitem">
-            <span class="metric-val" data-i18n="metrics.teknoVal">3rd Place</span>
-            <span class="metric-desc" data-i18n="metrics.teknoDesc">Teknofest 2025 Efficiency Challenge (EV)</span>
+          <div class="highlight-card">
+            <span class="hl-value" data-i18n="hl.teknoVal">3rd Place</span>
+            <span class="hl-label" data-i18n="hl.teknoDesc">Teknofest 2025 Efficiency Challenge EV</span>
           </div>
-          <div class="metric-item" role="listitem">
-            <span class="metric-val" data-i18n="metrics.shellVal">134 Teams</span>
-            <span class="metric-desc" data-i18n="metrics.shellDesc">Shell Eco-marathon Europe '26 track finish, Poland</span>
+          <div class="highlight-card">
+            <span class="hl-value" data-i18n="hl.shellVal">134 Teams</span>
+            <span class="hl-label" data-i18n="hl.shellDesc">Shell Eco-marathon '26 track finish, Poland</span>
           </div>
-          <div class="metric-item" role="listitem">
-            <span class="metric-val" data-i18n="metrics.plcVal">20+ Machines</span>
-            <span class="metric-desc" data-i18n="metrics.plcDesc">Industrial PLC &amp; drive commissioning, ~5% MTTR drop</span>
+          <div class="highlight-card">
+            <span class="hl-value">1 + 1 IP</span>
+            <span class="hl-label" data-i18n="hl.ipDesc">Registered Utility Model &amp; Patent Application</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Selected Engineering Work -->
-    <section id="projects" class="section">
+    <!-- Selected Work -->
+    <section id="work" class="section section-tinted">
       <div class="container">
-        <div class="section-head">
+        <div class="section-header">
           <div>
-            <p class="section-index">01</p>
-            <h2 class="section-title" data-i18n="projects.heading">Selected Engineering Work</h2>
+            <p class="section-eyebrow" data-i18n="work.eyebrow">Selected Work</p>
+            <h2 class="section-title" data-i18n="work.title">Hardware, firmware, and field validation.</h2>
           </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter projects">
-            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All (6)</button>
-            <button type="button" class="filter-btn" data-filter="power" role="tab" aria-selected="false" data-i18n="filter.power">Power &amp; Track</button>
-            <button type="button" class="filter-btn" data-filter="embedded" role="tab" aria-selected="false" data-i18n="filter.embedded">Embedded</button>
-            <button type="button" class="filter-btn" data-filter="rd" role="tab" aria-selected="false" data-i18n="filter.rd">R&amp;D &amp; App</button>
+
+          <div class="filter-pills" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">All</button>
+            <button type="button" class="filter-pill" data-filter="power" role="tab" aria-selected="false" data-i18n="filter.power">Power &amp; EV</button>
+            <button type="button" class="filter-pill" data-filter="embedded" role="tab" aria-selected="false" data-i18n="filter.embedded">Embedded</button>
+            <button type="button" class="filter-pill" data-filter="rd" role="tab" aria-selected="false" data-i18n="filter.rd">R&amp;D &amp; App</button>
           </div>
         </div>
 
-        <div class="project-list" id="projectList">
-
-          <!-- PROJECT 01: EV Motor Driver -->
-          <article class="project-entry" data-category="power embedded" data-project-id="ev-driver">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-01</span>
-                <span class="proj-period" data-i18n="p1.meta">Mavera Technology Team · Motor Driver Captain · Sep 2024 – Jul 2026</span>
+        <!-- FEATURED 1: EV Motor Driver with Interactive Top/Bottom PCB Flip -->
+        <article class="featured-card project-item" data-category="power embedded">
+          <div class="featured-media pcb-stage">
+            <div class="media-toolbar">
+              <span class="media-badge" id="pcbLayerLabel" data-i18n="p1.topLabel">Top Layer · STM32F103 &amp; Flyback SMPS</span>
+              <div class="segmented-switch" role="group" aria-label="Switch PCB layer">
+                <button type="button" class="seg-btn is-active" data-pcb-view="top" data-i18n="p1.btnTop">Top Layer</button>
+                <button type="button" class="seg-btn" data-pcb-view="bottom" data-i18n="p1.btnBottom">Bottom Layer</button>
               </div>
-              <h3 class="project-title" data-i18n="p1.title">72 V / 100 A 3-Phase BLDC Motor Driver</h3>
-              <p class="project-summary" data-i18n="p1.summary">
-                Designed a custom 3-phase BLDC inverter PCB and bare-metal C control firmware for our competition electric vehicle. Built around IRF4668 power MOSFETs, a flyback-topology isolated SMPS, isolated per-phase shunt current sensing for Field-Oriented Control (FOC), and an ACS770 sensor for DC bus fault logging.
-              </p>
+            </div>
+            <div class="pcb-frame">
+              <img
+                id="pcbImage"
+                src="assets/images/ev-pcb-top.png"
+                alt="Top layer 3D PCB render of the 72 V BLDC motor driver"
+                class="zoomable-img"
+                data-caption-en="Top layer 3D PCB render: STM32F103C8T6 control core, flyback SMPS, DC-link capacitor bank, gate drivers, and CAN interface."
+                data-caption-tr="Üst katman 3D PCB render: STM32F103C8T6 kontrol çekirdeği, flyback SMPS, DC-link kapasitör bankası, kapı sürücüler ve CAN arayüzü."
+              >
+            </div>
+          </div>
 
-              <dl class="spec-grid">
-                <div>
-                  <dt data-i18n="spec.bus">Bus &amp; Motor</dt>
-                  <dd>72 V nom (84 V max) · 3-Phase BLDC</dd>
-                </div>
-                <div>
-                  <dt data-i18n="spec.current">Current &amp; PWM</dt>
-                  <dd>100 A peak · 20 kHz switching</dd>
-                </div>
-                <div>
-                  <dt data-i18n="spec.power">Power Stage</dt>
-                  <dd>IRF4668 MOSFETs · Flyback isolated SMPS</dd>
-                </div>
-                <div>
-                  <dt data-i18n="spec.mcu">MCU &amp; Sensing</dt>
-                  <dd>STM32F103C8T6 · Isolated Shunts + ACS770</dd>
-                </div>
-              </dl>
+          <div class="featured-content">
+            <div class="card-meta">
+              <span class="meta-org">Mavera Technology Team</span>
+              <span class="meta-dot">·</span>
+              <span data-i18n="p1.role">Motor Driver Captain · Sep 2024 – Jul 2026</span>
+            </div>
+            <h3 class="card-title-lg" data-i18n="p1.title">72 V / 100 A 3-Phase BLDC Motor Driver</h3>
+            <p class="card-desc" data-i18n="p1.desc">
+              Designed a custom 3-phase electric vehicle inverter PCB and bare-metal C control firmware from scratch. Combines an IRF4668 MOSFET bridge and heavy-copper power busbars with a flyback isolated SMPS, isolated per-phase shunt sensing for Field-Oriented Control (FOC), and an ACS770 DC bus sensor for fault protection.
+            </p>
 
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="ev-driver" data-i18n="btn.notes">
-                  Technical notes &amp; architecture →
-                </button>
+            <div class="spec-chips">
+              <span>72 V nom / 84 V max</span>
+              <span>100 A peak</span>
+              <span>20 kHz PWM</span>
+              <span>IRF4668 MOSFET</span>
+              <span>STM32F103C8T6</span>
+              <span>FOC + ACS770</span>
+            </div>
+
+            <div class="card-footer">
+              <button type="button" class="link-action" data-open-project="ev-driver" data-i18n="btn.details">
+                Read technical breakdown →
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- FEATURED 2: Track Validation (Silesia Ring & Teknofest) -->
+        <article class="featured-card featured-reverse project-item" data-category="power">
+          <div class="featured-media track-gallery">
+            <figure class="track-photo">
+              <img
+                src="assets/images/silesia-inspection.jpg"
+                alt="Passed technical inspection at Silesia Ring, Poland"
+                class="zoomable-img"
+                data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026."
+                data-caption-tr="Silesia Ring, Polonya teknik kontrolü geçildi — Shell Eco-marathon Europe 2026."
+              >
+            </figure>
+            <figure class="track-photo">
+              <img
+                src="assets/images/silesia-track.jpg"
+                alt="Official track run at Shell Eco-marathon Europe 2026"
+                class="zoomable-img"
+                data-caption-en="Official track run on Silesia Ring during Shell Eco-marathon Europe 2026."
+                data-caption-tr="Shell Eco-marathon Europe 2026 sırasında Silesia Ring resmi pist sürüşü."
+              >
+            </figure>
+          </div>
+
+          <div class="featured-content">
+            <div class="card-meta">
+              <span class="meta-org">Teknofest &amp; Shell Eco-marathon</span>
+              <span class="meta-dot">·</span>
+              <span>2025 – 2026</span>
+            </div>
+            <h3 class="card-title-lg" data-i18n="p2.title">Competition Validation: Teknofest &amp; Silesia Ring</h3>
+            <p class="card-desc" data-i18n="p2.desc">
+              Validated our custom STM32F103C8T6 motor driver and closed-loop firmware under international scrutineering and race conditions. Placed 3rd nationally at Teknofest 2025 Efficiency Challenge, then passed full safety inspection and completed the track at Silesia Ring, Poland among 134 teams from 28 countries—the only Turkish team to complete the track in 2026.
+            </p>
+
+            <div class="mini-facts">
+              <div>
+                <strong data-i18n="p2.f1Title">Teknofest 2025</strong>
+                <span data-i18n="p2.f1Desc">3rd Place Nationally (EV Efficiency Challenge)</span>
+              </div>
+              <div>
+                <strong data-i18n="p2.f2Title">Shell Eco-marathon '26</strong>
+                <span data-i18n="p2.f2Desc">Track finished · 134 teams, 28 countries</span>
               </div>
             </div>
 
-            <figure class="figure-plate" data-photo-src="assets/images/ev-pcb-top.jpg" data-photo-alt="Top layer 3D PCB render of the 72V BLDC motor driver">
-              <div class="figure-bar">
-                <span>FIG 1.1</span>
-                <span data-i18n="p1.figTag">POWER STAGE &amp; FOC TOPOLOGY</span>
+            <div class="card-footer">
+              <button type="button" class="link-action" data-open-project="competition" data-i18n="btn.protocol">
+                Bench &amp; scrutineering protocol →
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2-Column Showcase Grid for Projects 3, 4, 5, 6 -->
+        <div class="projects-grid">
+
+          <!-- Project 3: QR Access Control -->
+          <article class="project-card project-item" data-category="embedded">
+            <div class="card-media media-diagram">
+              <img
+                src="assets/images/qr-access-diagram.png"
+                alt="ESP32 QR Access Control hardware and 7-module firmware block diagram"
+                class="zoomable-img"
+                data-caption-en="ESP32 QR Access Control System: GM65 UART reader, 7-module C/C++ firmware, offline RTC flash queue, MQTT ACK, and OTA."
+                data-caption-tr="ESP32 QR Geçiş Kontrol Sistemi: GM65 UART okuyucu, 7 modüllü C/C++ yazılım, çevrimdışı RTC kayıt, MQTT ACK ve OTA."
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="meta-org">ÇözümTR Payment System</span>
+                <span class="meta-dot">·</span>
+                <span data-i18n="p3.period">Aug – Sep 2026</span>
               </div>
-              <div class="figure-stage">
-                <!-- Technical SVG Block Schematic -->
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="72V 3-phase BLDC motor driver schematic block diagram">
-                  <!-- Grid lines -->
-                  <g class="svg-grid">
-                    <line x1="0" y1="60" x2="520" y2="60"/>
-                    <line x1="0" y1="120" x2="520" y2="120"/>
-                    <line x1="0" y1="180" x2="520" y2="180"/>
-                    <line x1="0" y1="240" x2="520" y2="240"/>
-                    <line x1="130" y1="0" x2="130" y2="300"/>
-                    <line x1="260" y1="0" x2="260" y2="300"/>
-                    <line x1="390" y1="0" x2="390" y2="300"/>
-                  </g>
-
-                  <!-- High-voltage isolation dashed zone -->
-                  <rect x="248" y="18" width="254" height="190" class="svg-zone" stroke-dasharray="4 4"/>
-                  <text x="494" y="32" text-anchor="end" class="svg-micro">ISOLATED POWER DOMAIN (72V NOM / 84V MAX)</text>
-
-                  <!-- Battery / Bus Input -->
-                  <rect x="22" y="34" width="110" height="54" class="svg-box"/>
-                  <text x="32" y="53" class="svg-label-bold">72V DC BUS</text>
-                  <text x="32" y="69" class="svg-sub">ACS770 Bus Sense</text>
-                  <text x="32" y="81" class="svg-sub">Bulk Cap Bank</text>
-
-                  <!-- Flyback SMPS -->
-                  <rect x="22" y="114" width="110" height="50" class="svg-box"/>
-                  <text x="32" y="133" class="svg-label-bold">FLYBACK SMPS</text>
-                  <text x="32" y="149" class="svg-sub">Isolated 12V / 3.3V</text>
-
-                  <!-- STM32F103C8T6 -->
-                  <rect x="22" y="192" width="178" height="84" class="svg-box svg-box-accent"/>
-                  <text x="34" y="213" class="svg-label-bold">STM32F103C8T6 CORE</text>
-                  <text x="34" y="230" class="svg-sub">· Bare-metal C firmware</text>
-                  <text x="34" y="244" class="svg-sub">· Indep. &amp; Compl. 20 kHz PWM</text>
-                  <text x="34" y="258" class="svg-sub">· Closed-loop FOC + CAN Bus</text>
-
-                  <!-- Gate Drivers -->
-                  <rect x="264" y="128" width="96" height="62" class="svg-box"/>
-                  <text x="274" y="149" class="svg-label-bold">GATE DRIVERS</text>
-                  <text x="274" y="165" class="svg-sub">3x Half-Bridge</text>
-                  <text x="274" y="178" class="svg-sub">Dead-time ctrl</text>
-
-                  <!-- 3-Phase MOSFET Bridge -->
-                  <rect x="264" y="42" width="132" height="64" class="svg-box svg-box-copper"/>
-                  <text x="274" y="62" class="svg-label-bold">3-PH IRF4668 BRIDGE</text>
-                  <text x="274" y="78" class="svg-sub">100 A Peak Inverter</text>
-                  <text x="274" y="92" class="svg-sub">Heavy-Cu Busbars</text>
-
-                  <!-- BLDC Motor -->
-                  <circle cx="456" cy="74" r="32" class="svg-box"/>
-                  <text x="456" y="71" text-anchor="middle" class="svg-label-bold">BLDC</text>
-                  <text x="456" y="85" text-anchor="middle" class="svg-sub">U · V · W</text>
-
-                  <!-- Phase Shunt Sensing -->
-                  <rect x="380" y="138" width="110" height="52" class="svg-box"/>
-                  <text x="390" y="157" class="svg-label-bold">PHASE SHUNTS</text>
-                  <text x="390" y="172" class="svg-sub">Isolated Iu, Iv</text>
-                  <text x="390" y="184" class="svg-sub">FOC Feedback</text>
-
-                  <!-- Routing lines -->
-                  <g class="svg-wire">
-                    <!-- Bus to Bridge -->
-                    <polyline points="132,61 264,61"/>
-                    <!-- Bus tap to Flyback -->
-                    <polyline points="77,88 77,114"/>
-                    <!-- Flyback to MCU & Gate Drivers -->
-                    <polyline points="77,164 77,192"/>
-                    <polyline points="132,140 264,140"/>
-                    <!-- MCU PWM to Gate Drivers -->
-                    <polyline points="200,220 312,220 312,190"/>
-                    <!-- Gate Drivers to Bridge -->
-                    <polyline points="312,128 312,106"/>
-                    <!-- Bridge to Motor (3 phase lines) -->
-                    <line x1="396" y1="64" x2="424" y2="64"/>
-                    <line x1="396" y1="74" x2="424" y2="74"/>
-                    <line x1="396" y1="84" x2="424" y2="84"/>
-                    <!-- Phase tap to Shunts -->
-                    <polyline points="410,84 410,138"/>
-                    <!-- Shunt feedback to MCU -->
-                    <polyline points="435,190 435,252 200,252"/>
-                  </g>
-
-                  <!-- Signal labels -->
-                  <text x="195" y="55" text-anchor="middle" class="svg-micro">72V / 100A</text>
-                  <text x="256" y="214" text-anchor="middle" class="svg-micro">6x PWM (20 kHz)</text>
-                  <text x="320" y="246" text-anchor="middle" class="svg-micro">ISOLATED ADC CURRENT SENSE</text>
-                </svg>
+              <h3 class="card-title" data-i18n="p3.title">Standalone ESP32 QR Access Control Unit</h3>
+              <p class="card-desc" data-i18n="p3.desc">
+                Converted an existing QR prototype into a standalone ESP32 access controller during a 20-day internship. Covered schematic capture, PCB layout, in-house toner/acetone board fabrication, and a 7-module C/C++ firmware architecture with encrypted QR verification, offline flash buffering, MQTT ACK, and OTA updates.
+              </p>
+              <div class="spec-chips">
+                <span>ESP32</span>
+                <span>GM65 UART</span>
+                <span>MQTT ACK</span>
+                <span>HW RTC + NTP</span>
+                <span>OTA</span>
               </div>
-              <figcaption data-i18n="p1.caption">
-                System architecture of the Mavera EV inverter board: isolated SMPS rails, 3-phase IRF4668 bridge, shunt FOC feedback, and STM32F103C8T6 control core.
-              </figcaption>
-            </figure>
+              <div class="card-footer">
+                <button type="button" class="link-action" data-open-project="qr-access" data-i18n="btn.details">
+                  Read technical breakdown →
+                </button>
+              </div>
+            </div>
           </article>
 
-          <!-- PROJECT 02: Competition Validation -->
-          <article class="project-entry" data-category="power" data-project-id="competition">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-02</span>
-                <span class="proj-period" data-i18n="p2.meta">Teknofest 2025 &amp; Shell Eco-marathon Europe 2026 · Poland &amp; Türkiye</span>
+          <!-- Project 4: Energy-Generating Wheels & IP -->
+          <article class="project-card project-item" data-category="rd power">
+            <div class="card-media media-docs">
+              <div class="media-toolbar media-toolbar-light">
+                <span class="media-badge-light" id="ipDocLabel">TR 2025 000143 Y</span>
+                <div class="segmented-switch segmented-light" role="group" aria-label="Switch IP document">
+                  <button type="button" class="seg-btn is-active" data-ip-view="utility" data-i18n="p4.btnUtility">Utility Model</button>
+                  <button type="button" class="seg-btn" data-ip-view="patent" data-i18n="p4.btnPatent">Patent Filing</button>
+                </div>
               </div>
-              <h3 class="project-title" data-i18n="p2.title">Track Validation: Teknofest &amp; Shell Eco-marathon</h3>
-              <p class="project-summary" data-i18n="p2.summary">
-                Took our custom motor driver hardware and firmware through full technical scrutineering and official race runs. Placed 3rd nationally at Teknofest 2025 Efficiency Challenge, then passed technical inspection and completed the official track at Silesia Ring, Poland among 134 teams from 28 countries—as the only Turkish team to finish the track in 2026.
+              <div class="doc-frame">
+                <img
+                  id="ipDocImage"
+                  src="assets/images/utility-model.jpg"
+                  alt="TÜRKPATENT Utility Model Certificate TR 2025 000143 Y"
+                  class="zoomable-img"
+                  data-caption-en="TÜRKPATENT Utility Model Certificate No: TR 2025 000143 Y (Issued September 21, 2026)."
+                  data-caption-tr="TÜRKPATENT Faydalı Model Belgesi No: TR 2025 000143 Y (21 Eylül 2026)."
+                >
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="meta-org" data-i18n="p4.org">R&amp;D &amp; Intellectual Property</span>
+                <span class="meta-dot">·</span>
+                <span data-i18n="p4.period">Aug 2021 – Present</span>
+              </div>
+              <h3 class="card-title" data-i18n="p4.title">Energy-Generating Wheels &amp; Road Anomaly Detection</h3>
+              <p class="card-desc" data-i18n="p4.desc">
+                Embeds 12 piezoelectric pairs per wheel inside tire layers to harvest energy from deformation while sensing road-surface anomalies. Built bench rigs and a bicycle prototype reaching ~60% pothole vs. speed-bump distinction. Granted Utility Model TR 2025 000143 Y and filed a separate patent application in Nov 2026.
               </p>
-
-              <dl class="spec-grid">
-                <div>
-                  <dt>Teknofest 2025</dt>
-                  <dd data-i18n="p2.tekno">3rd Place Nationally (Efficiency Challenge)</dd>
-                </div>
-                <div>
-                  <dt>Shell Eco-marathon '26</dt>
-                  <dd data-i18n="p2.shell">Silesia Ring, Poland · Track Completed</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p2.benchLabel">Pre-Event Bench</dt>
-                  <dd data-i18n="p2.benchVal">Dead-time, OCP limits, SMPS rail stability</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p2.pitLabel">Track Diagnostics</dt>
-                  <dd data-i18n="p2.pitVal">Live motor &amp; DC bus telemetry tuning</dd>
-                </div>
-              </dl>
-
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="competition" data-i18n="btn.protocol">
-                  View bench &amp; scrutineering protocol →
+              <div class="spec-chips">
+                <span>12 Piezo Pairs / Wheel</span>
+                <span>MOSFET · DC-DC · BMS</span>
+                <span>TR 2025 000143 Y</span>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="link-action" data-open-project="piezo-wheels" data-i18n="btn.details">
+                  Read technical breakdown →
                 </button>
               </div>
             </div>
-
-            <figure class="figure-plate" data-photo-src="assets/images/silesia-ring.jpg" data-photo-alt="Technical inspection passed at Silesia Ring, Poland">
-              <div class="figure-bar">
-                <span>FIG 2.1</span>
-                <span data-i18n="p2.figTag">FIELD VALIDATION PIPELINE</span>
-              </div>
-              <div class="figure-stage">
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="Track validation and bench test protocol diagram">
-                  <g class="svg-grid">
-                    <line x1="0" y1="75" x2="520" y2="75"/>
-                    <line x1="0" y1="150" x2="520" y2="150"/>
-                    <line x1="0" y1="225" x2="520" y2="225"/>
-                  </g>
-
-                  <!-- Step 1 -->
-                  <rect x="24" y="28" width="144" height="114" class="svg-box"/>
-                  <text x="36" y="49" class="svg-micro">STAGE 01</text>
-                  <text x="36" y="68" class="svg-label-bold">BENCH CHECKS</text>
-                  <text x="36" y="88" class="svg-sub">· PWM dead-time</text>
-                  <text x="36" y="103" class="svg-sub">· Gate-drive waveforms</text>
-                  <text x="36" y="118" class="svg-sub">· OCP &amp; SMPS rails</text>
-
-                  <!-- Step 2 -->
-                  <rect x="188" y="28" width="144" height="114" class="svg-box"/>
-                  <text x="200" y="49" class="svg-micro">STAGE 02</text>
-                  <text x="200" y="68" class="svg-label-bold">SCRUTINEERING</text>
-                  <text x="200" y="88" class="svg-sub">· HV insulation check</text>
-                  <text x="200" y="103" class="svg-sub">· E-stop shutoff test</text>
-                  <text x="200" y="118" class="svg-sub">· Harness routing</text>
-
-                  <!-- Step 3 -->
-                  <rect x="352" y="28" width="144" height="114" class="svg-box svg-box-accent"/>
-                  <text x="364" y="49" class="svg-micro">STAGE 03</text>
-                  <text x="364" y="68" class="svg-label-bold">TRACK &amp; PIT</text>
-                  <text x="364" y="88" class="svg-sub">· Live bus telemetry</text>
-                  <text x="364" y="103" class="svg-sub">· Commutation tuning</text>
-                  <text x="364" y="118" class="svg-sub">· Stint fault recovery</text>
-
-                  <!-- Arrows -->
-                  <g class="svg-wire">
-                    <line x1="168" y1="85" x2="188" y2="85"/>
-                    <line x1="332" y1="85" x2="352" y2="85"/>
-                  </g>
-
-                  <!-- Results log box -->
-                  <rect x="24" y="168" width="472" height="104" class="svg-box"/>
-                  <line x1="260" y1="168" x2="260" y2="272" class="svg-divider"/>
-                  <text x="38" y="191" class="svg-micro">TEKNOFEST 2025 · TÜRKIYE</text>
-                  <text x="38" y="213" class="svg-big">3rd Place</text>
-                  <text x="38" y="234" class="svg-sub">International Efficiency Challenge EV</text>
-                  <text x="38" y="250" class="svg-sub">Custom STM32F103C8T6 FOC drive</text>
-
-                  <text x="276" y="191" class="svg-micro">SHELL ECO-MARATHON EUROPE 2026</text>
-                  <text x="276" y="213" class="svg-big">Silesia Ring</text>
-                  <text x="276" y="234" class="svg-sub">134 teams · 28 countries · Passed tech</text>
-                  <text x="276" y="250" class="svg-sub">Only Turkish team to finish track ('26)</text>
-                </svg>
-              </div>
-              <figcaption data-i18n="p2.caption">
-                Pre-event bench verification, Silesia Ring safety scrutineering, and live stint diagnostics for the Mavera electric vehicle.
-              </figcaption>
-            </figure>
           </article>
 
-          <!-- PROJECT 03: QR Access Control -->
-          <article class="project-entry" data-category="embedded" data-project-id="qr-access">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-03</span>
-                <span class="proj-period" data-i18n="p3.meta">ÇözümTR Payment System · Embedded Systems Intern · Aug – Sep 2026</span>
+          <!-- Project 5: Piaroute -->
+          <article class="project-card project-item" data-category="rd">
+            <div class="card-media media-app">
+              <img
+                src="assets/images/piaroute-screens.jpg"
+                alt="Piaroute hazard-aware navigation mobile app screens"
+                class="zoomable-img"
+                data-caption-en="Piaroute mobile app: hazard-aware OpenStreetMap route comparison, manual reporting with KVKK consent, and street-level map pins."
+                data-caption-tr="Piaroute mobil uygulaması: OpenStreetMap alternatif rota karşılaştırması, KVKK onaylı manuel bildirim ve sokak seviyesi harita."
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="meta-org">Piaroute · $5,000 AWS Activate</span>
+                <span class="meta-dot">·</span>
+                <span>2026</span>
               </div>
-              <h3 class="project-title" data-i18n="p3.title">Standalone ESP32 QR Access Control Unit</h3>
-              <p class="project-summary" data-i18n="p3.summary">
-                Converted an existing QR prototype into a self-contained ESP32 access control unit during a 20-day internship. Handled MCU migration, part and enclosure selection, schematic and PCB layout, in-house fabrication via toner/acetone transfer, and a ground-up 7-module C/C++ firmware rewrite with offline flash buffering and OTA updates.
+              <h3 class="card-title" data-i18n="p5.title">Piaroute: Hazard-Aware Navigation App</h3>
+              <p class="card-desc" data-i18n="p5.desc">
+                Pre-launch road-anomaly reporting and navigation platform backed by $5,000 in AWS Activate credits. Compares alternate OpenStreetMap routes across car, transit, bike, and walking modes, applies KVKK face/plate blurring and EXIF stripping, and is designed to pair with our wheel sensor hardware after R&amp;D.
               </p>
-
-              <dl class="spec-grid">
-                <div>
-                  <dt data-i18n="p3.mcuLabel">MCU &amp; Reader</dt>
-                  <dd data-i18n="p3.mcuVal">ESP32 Dual-Core · GM65 UART Scanner</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p3.authLabel">Security</dt>
-                  <dd data-i18n="p3.authVal">Encrypted QR token + Config QR setup</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p3.commsLabel">Fleet Comms</dt>
-                  <dd>MQTT w/ ACK · HW RTC + NTP · OTA</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p3.fabLabel">Fabrication</dt>
-                  <dd data-i18n="p3.fabVal">In-house toner/acetone PCB &amp; assembly</dd>
-                </div>
-              </dl>
-
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="qr-access" data-i18n="btn.notes">
-                  Technical notes &amp; architecture →
+              <div class="spec-chips">
+                <span>OpenStreetMap</span>
+                <span>AWS Cloud</span>
+                <span data-i18n="p5.chipVerify">3-User Verification</span>
+                <span data-i18n="p5.chipKvkk">KVKK Blur &amp; EXIF Strip</span>
+              </div>
+              <div class="card-footer card-footer-split">
+                <button type="button" class="link-action" data-open-project="piaroute" data-i18n="btn.details">
+                  Read technical breakdown →
                 </button>
+                <a href="https://piaroute.com/waitlist" target="_blank" rel="noopener noreferrer" class="link-external">
+                  piaroute.com ↗
+                </a>
               </div>
             </div>
-
-            <figure class="figure-plate" data-photo-src="assets/images/qr-access-pcb.jpg" data-photo-alt="ESP32 QR Access Control board">
-              <div class="figure-bar">
-                <span>FIG 3.1</span>
-                <span data-i18n="p3.figTag">ESP32 7-MODULE FIRMWARE &amp; HARDWARE</span>
-              </div>
-              <div class="figure-stage">
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="ESP32 QR Access Control hardware and firmware block diagram">
-                  <g class="svg-grid">
-                    <line x1="0" y1="150" x2="520" y2="150"/>
-                    <line x1="173" y1="0" x2="173" y2="300"/>
-                    <line x1="346" y1="0" x2="346" y2="300"/>
-                  </g>
-
-                  <!-- Optical input -->
-                  <rect x="18" y="34" width="132" height="90" class="svg-box"/>
-                  <text x="28" y="53" class="svg-micro">INPUT / OPTICAL</text>
-                  <text x="28" y="70" class="svg-label-bold">GM65 QR SCANNER</text>
-                  <text x="28" y="88" class="svg-sub">· Sensing auto-trigger</text>
-                  <text x="28" y="102" class="svg-sub">· HW barcode decode</text>
-                  <text x="28" y="116" class="svg-sub">· UART serial link</text>
-
-                  <!-- ESP32 Core -->
-                  <rect x="184" y="24" width="152" height="110" class="svg-box svg-box-accent"/>
-                  <text x="194" y="43" class="svg-micro">MAIN CONTROLLER</text>
-                  <text x="194" y="61" class="svg-label-bold">ESP32 (7 MODULES)</text>
-                  <text x="194" y="80" class="svg-sub">· Modular C/C++ FW</text>
-                  <text x="194" y="95" class="svg-sub">· Encrypted QR verify</text>
-                  <text x="194" y="110" class="svg-sub">· Config QR provision</text>
-                  <text x="194" y="124" class="svg-sub">· Watchdog &amp; recovery</text>
-
-                  <!-- Relay Output -->
-                  <rect x="370" y="34" width="132" height="90" class="svg-box svg-box-copper"/>
-                  <text x="380" y="53" class="svg-micro">ACTUATION</text>
-                  <text x="380" y="70" class="svg-label-bold">RELAY &amp; STRIKE</text>
-                  <text x="380" y="88" class="svg-sub">· Access gating logic</text>
-                  <text x="380" y="102" class="svg-sub">· Relay drive stage</text>
-                  <text x="380" y="116" class="svg-sub">· Door strike timing</text>
-
-                  <!-- Bottom 3 subsystems -->
-                  <rect x="18" y="182" width="146" height="92" class="svg-box"/>
-                  <text x="28" y="201" class="svg-micro">PERSISTENCE</text>
-                  <text x="28" y="218" class="svg-label-bold">RTC &amp; FLASH BUF</text>
-                  <text x="28" y="236" class="svg-sub">· HW RTC + NTP sync</text>
-                  <text x="28" y="250" class="svg-sub">· Offline event queue</text>
-                  <text x="28" y="264" class="svg-sub">· Batch sync online</text>
-
-                  <rect x="187" y="182" width="146" height="92" class="svg-box"/>
-                  <text x="197" y="201" class="svg-micro">TELEMETRY</text>
-                  <text x="197" y="218" class="svg-label-bold">MQTT BROKER</text>
-                  <text x="197" y="236" class="svg-sub">· Remote door cmd</text>
-                  <text x="197" y="250" class="svg-sub">· ACK confirmation</text>
-                  <text x="197" y="264" class="svg-sub">· Event reporting</text>
-
-                  <rect x="356" y="182" width="146" height="92" class="svg-box"/>
-                  <text x="366" y="201" class="svg-micro">MAINTENANCE</text>
-                  <text x="366" y="218" class="svg-label-bold">OTA &amp; CONFIG</text>
-                  <text x="366" y="236" class="svg-sub">· Over-the-Air FW</text>
-                  <text x="366" y="250" class="svg-sub">· QR param updates</text>
-                  <text x="366" y="264" class="svg-sub">· Field recovery</text>
-
-                  <!-- Wires -->
-                  <g class="svg-wire">
-                    <line x1="150" y1="79" x2="184" y2="79"/>
-                    <line x1="336" y1="79" x2="370" y2="79"/>
-                    <line x1="260" y1="134" x2="260" y2="182"/>
-                    <polyline points="260,158 91,158 91,182"/>
-                    <polyline points="260,158 429,158 429,182"/>
-                  </g>
-
-                  <text x="167" y="72" text-anchor="middle" class="svg-micro">UART</text>
-                  <text x="353" y="72" text-anchor="middle" class="svg-micro">GPIO</text>
-                </svg>
-              </div>
-              <figcaption data-i18n="p3.caption">
-                End-to-end access verification, offline RTC-timestamped flash queue, MQTT ACK commands, and OTA fleet maintenance.
-              </figcaption>
-            </figure>
           </article>
 
-          <!-- PROJECT 04: Energy-Generating Wheels -->
-          <article class="project-entry" data-category="rd power" data-project-id="piezo-wheels">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-04</span>
-                <span class="proj-period" data-i18n="p4.meta">R&amp;D &amp; Intellectual Property · Aug 2021 – Present</span>
+          <!-- Project 6: AI Accident Prevention -->
+          <article class="project-card project-item" data-category="embedded rd">
+            <div class="card-media media-photo">
+              <img
+                src="assets/images/esp32-robot.jpg"
+                alt="ESP32-CAM and ATmega2560 accident prevention lab prototype"
+                class="zoomable-img"
+                data-caption-en="ESP32-CAM + ATmega2560 dual-MCU obstacle detection and sensor fusion prototype."
+                data-caption-tr="ESP32-CAM + ATmega2560 çift mikrodenetleyicili engel algılama ve sensör füzyonu prototipi."
+              >
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="meta-org" data-i18n="p6.org">Team Lead (3-Person Team)</span>
+                <span class="meta-dot">·</span>
+                <span data-i18n="p6.period">Jan – Jun 2025</span>
               </div>
-              <h3 class="project-title" data-i18n="p4.title">Energy-Generating Wheels &amp; Road Anomaly Detection</h3>
-              <p class="project-summary" data-i18n="p4.summary">
-                Long-term hardware R&amp;D embedding piezoelectric transducers inside wheel/tire layers to harvest electrical energy from tire deformation while simultaneously capturing road-surface anomaly signatures. Granted TÜRKPATENT Utility Model TR 2025 000143 Y and filed a separate patent application in November 2026.
+              <h3 class="card-title" data-i18n="p6.title">AI-Based Accident Prevention Prototype</h3>
+              <p class="card-desc" data-i18n="p6.desc">
+                Led a 3-person team building a dual-MCU (ESP32-CAM + ATmega2560) prototype combining camera inference (TensorFlow Lite, OpenCV) with ultrasonic distance sensing over UART/SPI links. Recorded 85% hazard detection accuracy across varying obstacle distances and lighting in controlled indoor runs.
               </p>
-
-              <dl class="spec-grid">
-                <div>
-                  <dt data-i18n="p4.transLabel">Transducer Layout</dt>
-                  <dd data-i18n="p4.transVal">12 Piezo Pairs / Wheel</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p4.protoLabel">Prototype Trial</dt>
-                  <dd data-i18n="p4.protoVal">Bicycle rig (~60% pothole vs. bump)</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p4.stageLabel">Power Conditioning</dt>
-                  <dd>MOSFET · DC-DC · BMS</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p4.ipLabel">IP Status</dt>
-                  <dd>TR 2025 000143 Y + Patent App (Nov '26)</dd>
-                </div>
-              </dl>
-
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="piezo-wheels" data-i18n="btn.notes">
-                  Technical notes &amp; IP details →
+              <div class="spec-chips">
+                <span>ESP32-CAM</span>
+                <span>ATmega2560</span>
+                <span>TensorFlow Lite</span>
+                <span>OpenCV</span>
+                <span data-i18n="p6.chipAcc">85% Lab Accuracy</span>
+              </div>
+              <div class="card-footer">
+                <button type="button" class="link-action" data-open-project="accident-prevention" data-i18n="btn.details">
+                  Read technical breakdown →
                 </button>
               </div>
             </div>
-
-            <figure class="figure-plate" data-photo-src="assets/images/utility-model.jpg" data-photo-alt="TÜRKPATENT Utility Model Certificate TR 2025 000143 Y">
-              <div class="figure-bar">
-                <span>FIG 4.1</span>
-                <span data-i18n="p4.figTag">DUAL-PATH HARVESTING &amp; SENSING</span>
-              </div>
-              <div class="figure-stage">
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="Piezoelectric wheel energy harvesting and road anomaly sensing diagram">
-                  <g class="svg-grid">
-                    <line x1="0" y1="150" x2="520" y2="150"/>
-                    <line x1="185" y1="0" x2="185" y2="300"/>
-                  </g>
-
-                  <!-- Wheel Cross-section Diagram -->
-                  <circle cx="96" cy="148" r="68" class="svg-box"/>
-                  <circle cx="96" cy="148" r="46" class="svg-zone" stroke-dasharray="3 3"/>
-                  <circle cx="96" cy="148" r="18" class="svg-box"/>
-                  <!-- 12 piezo ticks around ring -->
-                  <g class="svg-piezo">
-                    <rect x="92" y="84" width="8" height="10"/>
-                    <rect x="92" y="202" width="8" height="10"/>
-                    <rect x="32" y="144" width="10" height="8"/>
-                    <rect x="150" y="144" width="10" height="8"/>
-                    <rect x="128" y="96" width="8" height="8" transform="rotate(45 132 100)"/>
-                    <rect x="56" y="190" width="8" height="8" transform="rotate(45 60 194)"/>
-                    <rect x="56" y="96" width="8" height="8" transform="rotate(-45 60 100)"/>
-                    <rect x="128" y="190" width="8" height="8" transform="rotate(-45 132 194)"/>
-                  </g>
-                  <text x="96" y="242" text-anchor="middle" class="svg-label-bold">TIRE LAYER ARRAY</text>
-                  <text x="96" y="257" text-anchor="middle" class="svg-sub">12 Piezo Pairs / Wheel</text>
-
-                  <!-- Upper Path: Power Harvesting -->
-                  <rect x="208" y="34" width="130" height="86" class="svg-box svg-box-copper"/>
-                  <text x="218" y="53" class="svg-micro">ENERGY PATH</text>
-                  <text x="218" y="71" class="svg-label-bold">RECTIFY &amp; DC-DC</text>
-                  <text x="218" y="89" class="svg-sub">· MOSFET stage</text>
-                  <text x="218" y="104" class="svg-sub">· Voltage regulation</text>
-
-                  <rect x="370" y="34" width="130" height="86" class="svg-box"/>
-                  <text x="380" y="53" class="svg-micro">STORAGE</text>
-                  <text x="380" y="71" class="svg-label-bold">BMS &amp; BATTERY</text>
-                  <text x="380" y="89" class="svg-sub">· Charge control</text>
-                  <text x="380" y="104" class="svg-sub">· Vehicle aux rail</text>
-
-                  <!-- Lower Path: Anomaly Sensing -->
-                  <rect x="208" y="176" width="130" height="86" class="svg-box svg-box-accent"/>
-                  <text x="218" y="195" class="svg-micro">SIGNAL PATH</text>
-                  <text x="218" y="213" class="svg-label-bold">ADC &amp; FILTER</text>
-                  <text x="218" y="231" class="svg-sub">· Deformation pulse</text>
-                  <text x="218" y="246" class="svg-sub">· GPS + time fusion</text>
-
-                  <rect x="370" y="176" width="130" height="86" class="svg-box"/>
-                  <text x="380" y="195" class="svg-micro">CLASSIFICATION</text>
-                  <text x="380" y="213" class="svg-label-bold">ANOMALY ENGINE</text>
-                  <text x="380" y="231" class="svg-sub">· Pothole vs. bump</text>
-                  <text x="380" y="246" class="svg-sub">· ~60% early trial</text>
-
-                  <g class="svg-wire">
-                    <polyline points="164,148 186,148 186,77 208,77"/>
-                    <polyline points="186,148 186,219 208,219"/>
-                    <line x1="338" y1="77" x2="370" y2="77"/>
-                    <line x1="338" y1="219" x2="370" y2="219"/>
-                  </g>
-                </svg>
-              </div>
-              <figcaption data-i18n="p4.caption">
-                Dual-purpose tire-integrated piezoelectric architecture covered under Utility Model TR 2025 000143 Y and Patent Application (Nov 2026).
-              </figcaption>
-            </figure>
-          </article>
-
-          <!-- PROJECT 05: Piaroute -->
-          <article class="project-entry" data-category="rd" data-project-id="piaroute">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-05</span>
-                <span class="proj-period" data-i18n="p5.meta">Founder / Developer · Pre-Launch Waitlist · $5,000 AWS Credits · 2026</span>
-              </div>
-              <h3 class="project-title" data-i18n="p5.title">Piaroute: Hazard-Aware Navigation App</h3>
-              <p class="project-summary" data-i18n="p5.summary">
-                Building a road-anomaly reporting and hazard-aware navigation platform backed by $5,000 in AWS Activate credits. Computes alternate routes on OpenStreetMap across car, transit, bicycle, and walking modes while enforcing KVKK privacy controls (client-side face/plate blurring and EXIF stripping) ahead of planned wheel-sensor hardware integration.
-              </p>
-
-              <dl class="spec-grid">
-                <div>
-                  <dt data-i18n="p5.stageLabel">Stage</dt>
-                  <dd><a href="https://piaroute.com/waitlist" target="_blank" rel="noopener noreferrer" class="inline-link">piaroute.com/waitlist ↗</a></dd>
-                </div>
-                <div>
-                  <dt data-i18n="p5.mapLabel">Routing Engine</dt>
-                  <dd data-i18n="p5.mapVal">OpenStreetMap Multi-Modal</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p5.verifLabel">Verification</dt>
-                  <dd data-i18n="p5.verifVal">1–5 severity · 3-user pin confirmation</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p5.privLabel">Privacy (KVKK)</dt>
-                  <dd data-i18n="p5.privVal">Face/plate blur &amp; EXIF stripping</dd>
-                </div>
-              </dl>
-
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="piaroute" data-i18n="btn.notes">
-                  Technical notes &amp; pipeline →
-                </button>
-              </div>
-            </div>
-
-            <figure class="figure-plate" data-photo-src="assets/images/piaroute-screens.jpg" data-photo-alt="Piaroute hazard-aware navigation mobile app screenshots">
-              <div class="figure-bar">
-                <span>FIG 5.1</span>
-                <span data-i18n="p5.figTag">REPORTING, PRIVACY &amp; ROUTING FLOW</span>
-              </div>
-              <div class="figure-stage">
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="Piaroute hazard reporting and OpenStreetMap routing architecture">
-                  <g class="svg-grid">
-                    <line x1="0" y1="150" x2="520" y2="150"/>
-                  </g>
-
-                  <!-- Sources -->
-                  <rect x="20" y="36" width="136" height="84" class="svg-box"/>
-                  <text x="30" y="54" class="svg-micro">INPUT 01 (LIVE)</text>
-                  <text x="30" y="72" class="svg-label-bold">MANUAL REPORT</text>
-                  <text x="30" y="90" class="svg-sub">· Photo + GPS pin</text>
-                  <text x="30" y="104" class="svg-sub">· Severity 1 to 5</text>
-
-                  <rect x="20" y="176" width="136" height="84" class="svg-box" stroke-dasharray="4 3"/>
-                  <text x="30" y="194" class="svg-micro">INPUT 02 (R&amp;D)</text>
-                  <text x="30" y="212" class="svg-label-bold">WHEEL SENSOR</text>
-                  <text x="30" y="230" class="svg-sub">· Piezo telemetry</text>
-                  <text x="30" y="244" class="svg-sub">· Planned hardware</text>
-
-                  <!-- Privacy & Cloud -->
-                  <rect x="192" y="88" width="142" height="122" class="svg-box svg-box-accent"/>
-                  <text x="202" y="107" class="svg-micro">AWS BACKEND ($5K)</text>
-                  <text x="202" y="125" class="svg-label-bold">KVKK &amp; VERIFY</text>
-                  <text x="202" y="146" class="svg-sub">· Face/plate blur</text>
-                  <text x="202" y="161" class="svg-sub">· EXIF strip</text>
-                  <text x="202" y="176" class="svg-sub">· 3-user consensus</text>
-                  <text x="202" y="191" class="svg-sub">· Orange → Green pin</text>
-
-                  <!-- OSM Routing -->
-                  <rect x="368" y="88" width="132" height="122" class="svg-box svg-box-copper"/>
-                  <text x="378" y="107" class="svg-micro">NAVIGATION</text>
-                  <text x="378" y="125" class="svg-label-bold">OSM ROUTER</text>
-                  <text x="378" y="146" class="svg-sub">· Hazard weighting</text>
-                  <text x="378" y="161" class="svg-sub">· Alternate paths</text>
-                  <text x="378" y="176" class="svg-sub">· Car / Bike / Walk</text>
-                  <text x="378" y="191" class="svg-sub">· Time vs. risk</text>
-
-                  <g class="svg-wire">
-                    <polyline points="156,78 174,78 174,132 192,132"/>
-                    <polyline points="156,218 174,218 174,168 192,168"/>
-                    <line x1="334" y1="149" x2="368" y2="149"/>
-                  </g>
-                </svg>
-              </div>
-              <figcaption data-i18n="p5.caption">
-                Software companion to the wheel-sensor R&amp;D: KVKK-compliant photo reporting, 3-user pin validation, and hazard-aware OpenStreetMap routing.
-              </figcaption>
-            </figure>
-          </article>
-
-          <!-- PROJECT 06: AI Accident Prevention -->
-          <article class="project-entry" data-category="embedded rd" data-project-id="accident-prevention">
-            <div class="project-copy">
-              <div class="project-meta-row">
-                <span class="proj-num">PRJ-06</span>
-                <span class="proj-period" data-i18n="p6.meta">Team Lead (3-Person Team) · Jan – Jun 2025</span>
-              </div>
-              <h3 class="project-title" data-i18n="p6.title">Dual-MCU AI Accident Prevention Prototype</h3>
-              <p class="project-summary" data-i18n="p6.summary">
-                Led a 3-person engineering team building a dual-microcontroller (ESP32-CAM + ATmega2560) obstacle detection prototype combining camera vision, ultrasonic ranging, and edge ML inference. Achieved 85% hazard detection accuracy across varying obstacle distances and lighting in controlled indoor test runs.
-              </p>
-
-              <dl class="spec-grid">
-                <div>
-                  <dt data-i18n="p6.mcuLabel">Dual-MCU</dt>
-                  <dd>ESP32-CAM + ATmega2560</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p6.busLabel">Inter-MCU Links</dt>
-                  <dd>UART / SPI · Modular Vehicle Bus</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p6.mlLabel">Edge Vision</dt>
-                  <dd>TensorFlow Lite · OpenCV · Sensor Fusion</dd>
-                </div>
-                <div>
-                  <dt data-i18n="p6.resLabel">Lab Validation</dt>
-                  <dd data-i18n="p6.resVal">85% detection accuracy (controlled indoor)</dd>
-                </div>
-              </dl>
-
-              <div class="project-actions">
-                <button type="button" class="detail-trigger" data-open-project="accident-prevention" data-i18n="btn.notes">
-                  Technical notes &amp; test context →
-                </button>
-              </div>
-            </div>
-
-            <figure class="figure-plate" data-photo-src="assets/images/esp32-robot.jpg" data-photo-alt="ESP32-CAM and ATmega2560 lab prototype vehicle">
-              <div class="figure-bar">
-                <span>FIG 6.1</span>
-                <span data-i18n="p6.figTag">DUAL-MCU SENSOR FUSION</span>
-              </div>
-              <div class="figure-stage">
-                <svg class="tech-svg" viewBox="0 0 520 300" role="img" aria-label="Dual MCU ESP32-CAM and ATmega2560 sensor fusion diagram">
-                  <g class="svg-grid">
-                    <line x1="0" y1="150" x2="520" y2="150"/>
-                  </g>
-
-                  <!-- Vision Node -->
-                  <rect x="24" y="34" width="196" height="96" class="svg-box svg-box-accent"/>
-                  <text x="36" y="53" class="svg-micro">VISION &amp; EDGE ML NODE</text>
-                  <text x="36" y="72" class="svg-label-bold">ESP32-CAM</text>
-                  <text x="36" y="90" class="svg-sub">· Camera frame capture</text>
-                  <text x="36" y="105" class="svg-sub">· TensorFlow Lite / OpenCV</text>
-                  <text x="36" y="120" class="svg-sub">· Hazard classification</text>
-
-                  <!-- Real-time Control Node -->
-                  <rect x="24" y="168" width="196" height="96" class="svg-box"/>
-                  <text x="36" y="187" class="svg-micro">REAL-TIME I/O NODE</text>
-                  <text x="36" y="206" class="svg-label-bold">ATMEGA2560</text>
-                  <text x="36" y="224" class="svg-sub">· Ultrasonic distance array</text>
-                  <text x="36" y="239" class="svg-sub">· Deterministic timing</text>
-                  <text x="36" y="254" class="svg-sub">· Drive &amp; brake actuation</text>
-
-                  <!-- Fusion & Bus -->
-                  <rect x="284" y="88" width="212" height="122" class="svg-box svg-box-copper"/>
-                  <text x="296" y="107" class="svg-micro">DECISION &amp; INTERFACE</text>
-                  <text x="296" y="126" class="svg-label-bold">SENSOR FUSION LAYER</text>
-                  <text x="296" y="146" class="svg-sub">· Vision + ultrasonic gating</text>
-                  <text x="296" y="162" class="svg-sub">· 85% indoor lab accuracy</text>
-                  <text x="296" y="178" class="svg-sub">· Structured bus interface</text>
-                  <text x="296" y="194" class="svg-sub">· Varying light &amp; distance</text>
-
-                  <g class="svg-wire">
-                    <!-- Inter-MCU bus -->
-                    <line x1="122" y1="130" x2="122" y2="168"/>
-                    <!-- To Fusion -->
-                    <polyline points="220,82 252,82 252,132 284,132"/>
-                    <polyline points="220,216 252,216 252,168 284,168"/>
-                  </g>
-                  <text x="132" y="153" class="svg-micro">UART / SPI</text>
-                </svg>
-              </div>
-              <figcaption data-i18n="p6.caption">
-                Split-architecture lab prototype separating vision inference (ESP32-CAM) from deterministic ultrasonic sensing and actuation (ATmega2560).
-              </figcaption>
-            </figure>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- Capabilities & Development Workflow -->
-    <section id="skills" class="section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="section-index">02</p>
-            <h2 class="section-title" data-i18n="skills.heading">Technical Capabilities &amp; Workflow</h2>
-          </div>
-          <p class="section-note" data-i18n="skills.note">Tools, topologies, and bench practices used across projects.</p>
-        </div>
-
-        <table class="ledger-table skills-table">
-          <thead>
-            <tr>
-              <th data-i18n="skills.colDomain">Domain</th>
-              <th data-i18n="skills.colCore">Core Technologies &amp; Engineering Activities</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="col-key" data-i18n="skills.d1">Embedded &amp; Cloud</td>
-              <td>STM32F1/F4 (HAL/LL), ESP32, ATmega2560, ARM Cortex-M; C/C++ firmware; PWM, ADC/DAC, UART, SPI, I2C, CAN Bus, MQTT, RTC-NTP sync, OTA updates; AWS cloud.</td>
-            </tr>
-            <tr>
-              <td class="col-key" data-i18n="skills.d2">Power Electronics</td>
-              <td>IRF4668 MOSFETs, gate drivers, flyback isolated SMPS, ACS770 current sensing, isolated shunt phase current sensing, DC-DC converters, TRIAC switching, BMS, relay logic.</td>
-            </tr>
-            <tr>
-              <td class="col-key" data-i18n="skills.d3">Motor Control</td>
-              <td>72 V 3-phase BLDC motor control, independent and complementary PWM drive modes, PID and Field-Oriented Control (FOC) closed-loop algorithms, Hall and encoder feedback.</td>
-            </tr>
-            <tr>
-              <td class="col-key" data-i18n="skills.d4">PCB, CAD &amp; Industrial</td>
-              <td>Altium Designer, EasyEDA, KiCad (schematic capture and PCB layout); AutoCAD, DeskCNC, SolidWorks; PLC commissioning, HMI, sensor integration, and fault diagnosis.</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <!-- 4-Stage Hardware Workflow -->
-        <div class="workflow-band">
-          <div class="workflow-label" data-i18n="wf.title">HARDWARE &amp; EMBEDDED DEVELOPMENT WORKFLOW</div>
-          <ol class="workflow-steps">
-            <li>
-              <span class="wf-num">01</span>
-              <h3 data-i18n="wf.s1Title">Schematic &amp; PCB</h3>
-              <p data-i18n="wf.s1Desc">MCU &amp; gate-drive layout, IRF4668 &amp; ACS770 power routing, flyback isolated SMPS, in-house and fab boards.</p>
-            </li>
-            <li>
-              <span class="wf-num">02</span>
-              <h3 data-i18n="wf.s2Title">Embedded Firmware</h3>
-              <p data-i18n="wf.s2Desc">STM32F1/F4 &amp; ESP32 C/C++, independent/complementary PWM, isolated shunt FOC sensing, MQTT, RTC-NTP, OTA.</p>
-            </li>
-            <li>
-              <span class="wf-num">03</span>
-              <h3 data-i18n="wf.s3Title">Power &amp; Motor Drive</h3>
-              <p data-i18n="wf.s3Desc">72 V nom / 84 V max bus, 20 kHz PWM / 100 A peak 3-phase BLDC drive, piezoelectric DC-DC &amp; BMS stage.</p>
-            </li>
-            <li>
-              <span class="wf-num">04</span>
-              <h3 data-i18n="wf.s4Title">Test &amp; Validation</h3>
-              <p data-i18n="wf.s4Desc">Bench &amp; dyno checks, 12-pair piezo wheel rigs, scrutineering &amp; track runs at Teknofest and Silesia Ring.</p>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- Industrial Experience -->
+    <!-- Experience -->
     <section id="experience" class="section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-header">
           <div>
-            <p class="section-index">03</p>
-            <h2 class="section-title" data-i18n="exp.heading">Industrial Automation, CNC &amp; Internships</h2>
+            <p class="section-eyebrow" data-i18n="exp.eyebrow">Experience</p>
+            <h2 class="section-title" data-i18n="exp.title">Internships, industrial automation, and shop-floor work.</h2>
           </div>
-          <p class="section-note" data-i18n="exp.note">Engineering internships and hands-on shop-floor roles (2023–2026).</p>
+          <p class="section-sub" data-i18n="exp.sub">From embedded PCB design to commissioning 20+ production machines and operating CNC lines (2023–2026).</p>
         </div>
 
-        <div class="exp-ledger">
-          <div class="exp-row">
-            <div class="exp-date" data-i18n="exp.d1">Aug 2026 – Sep 2026</div>
-            <div class="exp-role">
-              <strong data-i18n="exp.r1Role">Embedded Systems Intern</strong>
-              <span>ÇözümTR Payment System</span>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.d1">Aug 2026 – Sep 2026</div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <h3 data-i18n="exp.r1Role">Embedded Systems Intern</h3>
+                <span class="timeline-company">ÇözümTR Payment System</span>
+              </div>
+              <p data-i18n="exp.r1Desc">
+                Converted a QR prototype into a standalone ESP32 access control unit; redesigned hardware/PCB in-house and built 7-module C/C++ firmware with MQTT ACK, RTC-NTP sync, offline flash buffering, and OTA updates.
+              </p>
             </div>
-            <p class="exp-desc" data-i18n="exp.r1Desc">
-              Converted a QR prototype into a standalone ESP32 access control unit; redesigned hardware/PCB in-house and built 7-module C/C++ firmware with MQTT ACK, RTC-NTP sync, offline flash buffering, and OTA updates.
-            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.d2">Jan 2026 – Feb 2026</div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <h3 data-i18n="exp.r2Role">Electrical &amp; Electronics Intern</h3>
+                <span class="timeline-company">Bellona Mobilya A.Ş.</span>
+              </div>
+              <p data-i18n="exp.r2Desc">
+                Commissioned electrical panels and PLC automation for 20+ production machines (synchronous, asynchronous, and servo drives); built MOSFET/TRIAC test circuits and reduced average MTTR by ~5%.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.d3">Jun 2025 – Aug 2025</div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <h3 data-i18n="exp.r3Role">CNC Machine Operator</h3>
+                <span class="timeline-company">Yonpaş Orman Ürünleri</span>
+              </div>
+              <p data-i18n="exp.r3Desc">
+                Prepared AutoCAD and DeskCNC drawings, tuned CNC toolpaths, and supported production setup and machine fault checks.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.d4">Jul 2024 – Sep 2024</div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <h3 data-i18n="exp.r4Role">CNC Machine Operator</h3>
+                <span class="timeline-company">Form Strafor</span>
+              </div>
+              <p data-i18n="exp.r4Desc">
+                Handled CAD/CAM nesting and cutting parameters to reduce scrap while maintaining tight dimensional tolerances.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date" data-i18n="exp.d5">Jun 2023 – Nov 2023</div>
+            <div class="timeline-body">
+              <div class="timeline-head">
+                <h3 data-i18n="exp.r5Role">Maintenance &amp; Repair Operator</h3>
+                <span class="timeline-company">Dienni Mobilya San. ve Tic. Ltd. Şti.</span>
+              </div>
+              <p data-i18n="exp.r5Desc">
+                Diagnosed mechanical and electrical faults on shop-floor equipment and logged recurring issues to streamline maintenance.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Engineering Workflow -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="skills.eyebrow">Technical Stack</p>
+            <h2 class="section-title" data-i18n="skills.title">Core engineering capabilities.</h2>
+          </div>
+          <p class="section-sub" data-i18n="skills.sub">Tools, topologies, and hardware workflows applied across bench, factory floor, and track.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3 data-i18n="skills.d1">Embedded &amp; Cloud</h3>
+            <p class="skill-desc" data-i18n="skills.d1Desc">Bare-metal and modular C/C++ firmware across ARM Cortex-M and Wi-Fi microcontrollers.</p>
+            <div class="skill-tags">
+              <span>STM32F1/F4 (HAL/LL)</span>
+              <span>ESP32</span>
+              <span>ATmega2560</span>
+              <span>C / C++</span>
+              <span>CAN Bus</span>
+              <span>UART / SPI / I2C</span>
+              <span>PWM &amp; ADC/DAC</span>
+              <span>MQTT &amp; OTA</span>
+              <span>AWS Cloud</span>
+            </div>
           </div>
 
-          <div class="exp-row">
-            <div class="exp-date" data-i18n="exp.d2">Jan 2026 – Feb 2026</div>
-            <div class="exp-role">
-              <strong data-i18n="exp.r2Role">Electrical &amp; Electronics Intern</strong>
-              <span>Bellona Mobilya A.Ş.</span>
+          <div class="skill-card">
+            <h3 data-i18n="skills.d2">Power Electronics</h3>
+            <p class="skill-desc" data-i18n="skills.d2Desc">High-current switching stages, galvanic isolation, and precision current measurement.</p>
+            <div class="skill-tags">
+              <span>IRF4668 MOSFETs</span>
+              <span>Gate Drivers</span>
+              <span>Flyback Isolated SMPS</span>
+              <span>Isolated Shunt Sensing</span>
+              <span>ACS770 Current Sensor</span>
+              <span>DC-DC Converters</span>
+              <span>TRIAC Switching</span>
+              <span>BMS &amp; Relay Logic</span>
             </div>
-            <p class="exp-desc" data-i18n="exp.r2Desc">
-              Commissioned electrical panels and PLC automation for 20+ production machines (synchronous, asynchronous, and servo drives); built MOSFET/TRIAC test circuits and reduced average MTTR by ~5%.
-            </p>
           </div>
 
-          <div class="exp-row">
-            <div class="exp-date" data-i18n="exp.d3">Jun 2025 – Aug 2025</div>
-            <div class="exp-role">
-              <strong data-i18n="exp.r3Role">CNC Machine Operator</strong>
-              <span>Yonpaş Orman Ürünleri</span>
+          <div class="skill-card">
+            <h3 data-i18n="skills.d3">Motor Control</h3>
+            <p class="skill-desc" data-i18n="skills.d3Desc">Closed-loop 3-phase electric vehicle traction drives tested on dyno and race track.</p>
+            <div class="skill-tags">
+              <span>72 V 3-Phase BLDC</span>
+              <span>Field-Oriented Control (FOC)</span>
+              <span>PID Control</span>
+              <span>Indep. &amp; Compl. PWM</span>
+              <span>Hall &amp; Encoder Feedback</span>
+              <span>Dead-Time &amp; OCP Tuning</span>
             </div>
-            <p class="exp-desc" data-i18n="exp.r3Desc">
-              Prepared AutoCAD and DeskCNC drawings, tuned CNC toolpaths, and supported production setup and machine fault checks.
-            </p>
           </div>
 
-          <div class="exp-row">
-            <div class="exp-date" data-i18n="exp.d4">Jul 2024 – Sep 2024</div>
-            <div class="exp-role">
-              <strong data-i18n="exp.r4Role">CNC Machine Operator</strong>
-              <span>Form Strafor</span>
+          <div class="skill-card">
+            <h3 data-i18n="skills.d4">PCB, CAD &amp; Industrial</h3>
+            <p class="skill-desc" data-i18n="skills.d4Desc">Full schematic-to-fabrication workflow plus factory PLC and drive commissioning.</p>
+            <div class="skill-tags">
+              <span>Altium Designer</span>
+              <span>EasyEDA</span>
+              <span>KiCad</span>
+              <span>AutoCAD &amp; DeskCNC</span>
+              <span>SolidWorks</span>
+              <span>PLC &amp; HMI</span>
+              <span>Servo / Sync / Async Drives</span>
+              <span>Fault Diagnosis</span>
             </div>
-            <p class="exp-desc" data-i18n="exp.r4Desc">
-              Handled CAD/CAM nesting and cutting parameters to reduce material scrap while holding tight part dimensions.
-            </p>
-          </div>
-
-          <div class="exp-row">
-            <div class="exp-date" data-i18n="exp.d5">Jun 2023 – Nov 2023</div>
-            <div class="exp-role">
-              <strong data-i18n="exp.r5Role">Maintenance &amp; Repair Operator</strong>
-              <span>Dienni Mobilya San. ve Tic. Ltd. Şti.</span>
-            </div>
-            <p class="exp-desc" data-i18n="exp.r5Desc">
-              Diagnosed mechanical and electrical faults on shop-floor equipment and logged recurring failure modes to speed up maintenance.
-            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Research, IP & Education -->
-    <section id="ip" class="section">
+    <section id="research" class="section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-header">
           <div>
-            <p class="section-index">04</p>
-            <h2 class="section-title" data-i18n="ip.heading">Intellectual Property, Research &amp; Education</h2>
+            <p class="section-eyebrow" data-i18n="ip.eyebrow">Credentials</p>
+            <h2 class="section-title" data-i18n="ip.title">Intellectual property, research, and education.</h2>
           </div>
-          <p class="section-note" data-i18n="ip.note">Formal filings, academic record, and technical training.</p>
         </div>
 
-        <div class="two-col-ledger">
-          <div class="ledger-col">
-            <h3 class="sub-heading" data-i18n="ip.subIp">Intellectual Property &amp; Publication</h3>
-            <ul class="record-list">
-              <li>
-                <span class="record-code">TR 2025 000143 Y</span>
-                <strong data-i18n="ip.umTitle">Registered Utility Model — Energy-Generating Wheel System</strong>
-                <p data-i18n="ip.umDesc">Issued by TÜRKPATENT on September 21, 2026 (Eskişehir Osmangazi University).</p>
-              </li>
-              <li>
-                <span class="record-code">PATENT APP · NOV 2026</span>
-                <strong data-i18n="ip.patTitle">Tire-Integrated Piezoelectric Energy Generation &amp; Road Anomaly Detection</strong>
-                <p data-i18n="ip.patDesc">Filed via ePATS on November 23, 2026 covering dual energy-harvesting and road-surface deformation sensing.</p>
-              </li>
-              <li>
-                <span class="record-code">LITERATURE REVIEW</span>
-                <strong>Piezoelectric Materials: A Comparative Review of Quartz, PZT, and PVDF</strong>
-                <p data-i18n="ip.pubDesc">Compares energy conversion efficiency, Curie temperature, and environmental impact across piezoelectric materials. Published on ResearchGate and Academia.edu.</p>
-              </li>
-            </ul>
-          </div>
+        <div class="credentials-grid">
+          <!-- Left: IP & Publication -->
+          <div class="cred-column">
+            <h3 class="cred-heading" data-i18n="ip.subIp">Intellectual Property &amp; Publication</h3>
 
-          <div class="ledger-col">
-            <h3 class="sub-heading" data-i18n="ip.subEdu">Education</h3>
-            <div class="edu-block">
-              <div class="edu-top">
-                <strong data-i18n="ip.degTitle">B.Sc. in Electrical and Electronics Engineering</strong>
-                <span class="mono-label">2022 – 2027</span>
-              </div>
-              <p class="edu-school">Eskişehir Osmangazi University · <span data-i18n="ip.gpa">GPA: 2.91 / 4.00 · Expected June 2027</span></p>
-              <ul class="course-list">
-                <li data-i18n="ip.c1">Power Electronics &amp; Switching Converters</li>
-                <li data-i18n="ip.c2">Electrical Machines &amp; Industrial Drives</li>
-                <li data-i18n="ip.c3">Microcontrollers &amp; Embedded C</li>
-                <li data-i18n="ip.c4">Digital Control Systems &amp; Circuit Analysis</li>
-              </ul>
+            <div class="cred-card">
+              <span class="cred-tag">TR 2025 000143 Y</span>
+              <h4 data-i18n="ip.umTitle">Registered Utility Model — Energy-Generating Wheel System</h4>
+              <p data-i18n="ip.umDesc">Issued by TÜRKPATENT on September 21, 2026 (Eskişehir Osmangazi University).</p>
             </div>
 
-            <h3 class="sub-heading mt-lg" data-i18n="ip.subTrain">Training Programs</h3>
-            <div class="training-list">
-              <div class="training-row">
+            <div class="cred-card">
+              <span class="cred-tag" data-i18n="ip.patTag">Patent Application · Nov 2026</span>
+              <h4 data-i18n="ip.patTitle">Tire-Integrated Piezoelectric Energy Generation &amp; Road Anomaly Detection</h4>
+              <p data-i18n="ip.patDesc">Filed via ePATS on November 23, 2026 covering tire-embedded harvesting and ADC-based road anomaly detection.</p>
+            </div>
+
+            <div class="cred-card">
+              <span class="cred-tag" data-i18n="ip.pubTag">Literature Review · ResearchGate &amp; Academia.edu</span>
+              <h4>Piezoelectric Materials: A Comparative Review of Quartz, PZT, and PVDF</h4>
+              <p data-i18n="ip.pubDesc">Compares energy conversion efficiency, Curie temperature, and environmental impact across piezoelectric materials.</p>
+            </div>
+          </div>
+
+          <!-- Right: Education & Training -->
+          <div class="cred-column">
+            <h3 class="cred-heading" data-i18n="ip.subEdu">Education</h3>
+            <div class="cred-card cred-edu">
+              <div class="edu-header">
+                <h4 data-i18n="ip.degTitle">B.Sc. in Electrical and Electronics Engineering</h4>
+                <span class="edu-year">2022 – 2027</span>
+              </div>
+              <p class="edu-meta">Eskişehir Osmangazi University · <span data-i18n="ip.gpa">Expected June 2027 · GPA 2.91 / 4.00</span></p>
+              <div class="skill-tags">
+                <span data-i18n="ip.c1">Power Electronics &amp; Switching Converters</span>
+                <span data-i18n="ip.c2">Electrical Machines &amp; Industrial Drives</span>
+                <span data-i18n="ip.c3">Microcontrollers &amp; Embedded C</span>
+                <span data-i18n="ip.c4">Digital Control Systems &amp; Circuit Analysis</span>
+              </div>
+            </div>
+
+            <h3 class="cred-heading mt-md" data-i18n="ip.subTrain">Courses &amp; Programs</h3>
+            <div class="program-list">
+              <div class="program-row">
                 <div>
                   <strong>TEI Aviation Engines School (6th Term)</strong>
                   <span>TEI - TUSAŞ Motor Sanayii A.Ş.</span>
                 </div>
-                <span class="mono-label">Jan – Jun 2026</span>
+                <span class="program-date">Jan – Jun 2026</span>
               </div>
-              <div class="training-row">
+              <div class="program-row">
                 <div>
                   <strong>English Opportunity Program (6th Term)</strong>
                   <span>Esas Social / Berlitz Corporation</span>
                 </div>
-                <span class="mono-label">Apr 2026 – Present</span>
+                <span class="program-date" data-i18n="ip.t2Date">Apr 2026 – Present</span>
               </div>
-              <div class="training-row">
+              <div class="program-row">
                 <div>
                   <strong>Applications of AI for Predictive Maintenance</strong>
                   <span>NVIDIA Deep Learning Institute</span>
                 </div>
-                <span class="mono-label">2025</span>
+                <span class="program-date">2025</span>
               </div>
-              <div class="training-row">
+              <div class="program-row">
                 <div>
                   <strong>Digitalization for Entrepreneurs (Enhancer)</strong>
                   <span>ICMPD Entrepreneurship Program</span>
                 </div>
-                <span class="mono-label">Aug 2025 – Present</span>
+                <span class="program-date" data-i18n="ip.t4Date">Aug 2025 – Present</span>
               </div>
             </div>
           </div>
@@ -1004,40 +636,36 @@
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section section-contact">
+    <section id="contact" class="section section-tinted section-contact">
       <div class="container">
-        <div class="contact-grid">
-          <div>
-            <p class="section-index">05</p>
-            <h2 class="section-title" data-i18n="contact.heading">Contact</h2>
+        <div class="contact-card">
+          <div class="contact-copy">
+            <p class="section-eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 class="section-title" data-i18n="contact.title">Let's talk engineering.</h2>
             <p class="contact-lead" data-i18n="contact.lead">
-              Open to engineering internships, R&amp;D collaborations, and graduate roles in power electronics, motor drives, and embedded systems.
+              Open to internships, R&amp;D collaborations, and engineering roles in power electronics, motor drives, and embedded systems.
             </p>
           </div>
 
-          <div class="contact-details">
-            <div class="contact-row">
-              <span class="mono-label">EMAIL</span>
-              <div class="contact-val-group">
-                <a href="mailto:onaykadir99@gmail.com" class="contact-link">onaykadir99@gmail.com</a>
-                <button type="button" class="copy-btn" id="copyEmail" data-copy="onaykadir99@gmail.com" data-i18n="btn.copy">Copy</button>
+          <div class="contact-methods">
+            <div class="contact-line">
+              <span class="contact-k" data-i18n="contact.email">Email</span>
+              <div class="contact-v-wrap">
+                <a href="mailto:onaykadir99@gmail.com" class="contact-v">onaykadir99@gmail.com</a>
+                <button type="button" class="copy-pill" id="copyEmail" data-copy="onaykadir99@gmail.com" data-i18n="btn.copy">Copy</button>
               </div>
             </div>
-            <div class="contact-row">
-              <span class="mono-label" data-i18n="contact.phone">PHONE</span>
-              <a href="tel:+905071345933" class="contact-link">+90 507 134 5933</a>
+            <div class="contact-line">
+              <span class="contact-k" data-i18n="contact.phone">Phone</span>
+              <a href="tel:+905071345933" class="contact-v">+90 507 134 5933</a>
             </div>
-            <div class="contact-row">
-              <span class="mono-label">GITHUB</span>
-              <a href="https://github.com/kadir0123" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/kadir0123 ↗</a>
+            <div class="contact-line">
+              <span class="contact-k">LinkedIn</span>
+              <a href="https://linkedin.com/in/kadironay1" target="_blank" rel="noopener noreferrer" class="contact-v">linkedin.com/in/kadironay1 ↗</a>
             </div>
-            <div class="contact-row">
-              <span class="mono-label">LINKEDIN</span>
-              <a href="https://linkedin.com/in/kadironay1" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/kadironay1 ↗</a>
-            </div>
-            <div class="contact-row">
-              <span class="mono-label" data-i18n="contact.loc">LOCATION</span>
-              <span>Eskişehir, Türkiye</span>
+            <div class="contact-line">
+              <span class="contact-k">GitHub</span>
+              <a href="https://github.com/kadir0123" target="_blank" rel="noopener noreferrer" class="contact-v">github.com/kadir0123 ↗</a>
             </div>
           </div>
         </div>
@@ -1047,22 +675,29 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Kadir Önay · Electrical &amp; Electronics Engineering</span>
-      <span class="mono-label">ESKİŞEHİR · 2026</span>
+      <span>Kadir Önay · Eskişehir, Türkiye</span>
+      <span data-i18n="footer.right">Electrical &amp; Electronics Engineering Portfolio</span>
     </div>
   </footer>
 
-  <!-- Technical Notes Side Dossier Drawer -->
-  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
-  <aside class="dossier-drawer" id="dossierDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
-    <div class="drawer-header">
-      <span class="mono-label" id="drawerCode">PRJ-01</span>
-      <button type="button" class="ctrl-btn" id="drawerClose" aria-label="Close technical notes" data-i18n="btn.close">Close [Esc]</button>
+  <!-- Technical Breakdown Drawer -->
+  <div class="backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="detail-drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-top">
+      <span class="drawer-tag" id="drawerTag">Technical Breakdown</span>
+      <button type="button" class="pill-btn" id="drawerClose" aria-label="Close" data-i18n="btn.close">Close</button>
     </div>
-    <div class="drawer-body" id="drawerBody">
-      <!-- Populated dynamically by script.js -->
-    </div>
+    <div class="drawer-content" id="drawerBody"></div>
   </aside>
+
+  <!-- Full-Resolution Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
 
   <script src="script.js"></script>
 </body>

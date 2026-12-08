@@ -986,61 +986,60 @@
   }
 
   // --------------------------------------------------------------------------
-  // Progressive Photo Detection on Figure Plates
-  // If user drops matching JPG/PNG into assets/images/, show Photo + Schematic toggle
+  // Progressive Photo Switcher on Figure Plates
+  // Add filenames here once real photos are placed in assets/images/
   // --------------------------------------------------------------------------
+  const AVAILABLE_PHOTOS = [];
+
   function initFigurePhotos() {
+    if (!AVAILABLE_PHOTOS.length) return;
     document.querySelectorAll(".figure-plate[data-photo-src]").forEach((plate) => {
       const src = plate.getAttribute("data-photo-src");
       const alt = plate.getAttribute("data-photo-alt") || "";
-      if (!src) return;
+      if (!src || !AVAILABLE_PHOTOS.includes(src)) return;
 
-      const probe = new Image();
-      probe.onload = () => {
-        const stage = plate.querySelector(".figure-stage");
-        const bar = plate.querySelector(".figure-bar");
-        const svg = stage ? stage.querySelector("svg") : null;
-        if (!stage || !bar || !svg) return;
+      const stage = plate.querySelector(".figure-stage");
+      const bar = plate.querySelector(".figure-bar");
+      const svg = stage ? stage.querySelector("svg") : null;
+      if (!stage || !bar || !svg) return;
 
-        const img = document.createElement("img");
-        img.src = src;
-        img.alt = alt;
-        img.className = "plate-photo";
-        stage.appendChild(img);
+      const img = document.createElement("img");
+      img.src = src;
+      img.alt = alt;
+      img.className = "plate-photo";
+      stage.appendChild(img);
+      svg.style.display = "none";
+
+      const wrap = document.createElement("div");
+      wrap.className = "figure-bar-actions";
+
+      const photoBtn = document.createElement("button");
+      photoBtn.type = "button";
+      photoBtn.className = "fig-switch is-active";
+      photoBtn.textContent = "PHOTO";
+
+      const diagBtn = document.createElement("button");
+      diagBtn.type = "button";
+      diagBtn.className = "fig-switch";
+      diagBtn.textContent = "DIAGRAM";
+
+      photoBtn.addEventListener("click", () => {
+        img.style.display = "block";
         svg.style.display = "none";
+        photoBtn.classList.add("is-active");
+        diagBtn.classList.remove("is-active");
+      });
 
-        const wrap = document.createElement("div");
-        wrap.className = "figure-bar-actions";
+      diagBtn.addEventListener("click", () => {
+        img.style.display = "none";
+        svg.style.display = "block";
+        diagBtn.classList.add("is-active");
+        photoBtn.classList.remove("is-active");
+      });
 
-        const photoBtn = document.createElement("button");
-        photoBtn.type = "button";
-        photoBtn.className = "fig-switch is-active";
-        photoBtn.textContent = "PHOTO";
-
-        const diagBtn = document.createElement("button");
-        diagBtn.type = "button";
-        diagBtn.className = "fig-switch";
-        diagBtn.textContent = "DIAGRAM";
-
-        photoBtn.addEventListener("click", () => {
-          img.style.display = "block";
-          svg.style.display = "none";
-          photoBtn.classList.add("is-active");
-          diagBtn.classList.remove("is-active");
-        });
-
-        diagBtn.addEventListener("click", () => {
-          img.style.display = "none";
-          svg.style.display = "block";
-          diagBtn.classList.add("is-active");
-          photoBtn.classList.remove("is-active");
-        });
-
-        wrap.appendChild(photoBtn);
-        wrap.appendChild(diagBtn);
-        bar.appendChild(wrap);
-      };
-      probe.src = src;
+      wrap.appendChild(photoBtn);
+      wrap.appendChild(diagBtn);
+      bar.appendChild(wrap);
     });
   }
 

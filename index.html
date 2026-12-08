@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -364,18 +364,26 @@
           </div>
         </div>
 
-        <!-- 2-Column Education/IP & Certificates -->
+        <!-- Dedicated Education Block (Clearly Separated) -->
+        <div class="edu-block">
+          <h3 class="sub-heading" data-i18n="bg.edu">Education</h3>
+          <div class="edu-card">
+            <div class="info-top">
+              <strong data-i18n="ip.degTitle">B.Sc. Electrical &amp; Electronics Engineering</strong>
+              <span class="info-date">2022 – 2027</span>
+            </div>
+            <p class="info-sub">Eskişehir Osmangazi University · <span data-i18n="ip.gpa">Expected June 2027 · GPA 2.91 / 4.00</span></p>
+            <p class="edu-courses">
+              <span class="edu-courses-label" data-i18n="ip.courseLabel">Core Coursework:</span>
+              <span data-i18n="ip.courses">Power Electronics &amp; Switching Converters · Electrical Machines &amp; Industrial Drives · Microcontrollers &amp; Embedded C · Digital Control Systems &amp; Circuit Analysis</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- 2-Column Split: IP & Publication (Left) | Courses & Competition Cert (Right) -->
         <div class="bg-grid">
           <div class="bg-col">
-            <h3 class="sub-heading" data-i18n="bg.eduIp">Education, IP &amp; Publication</h3>
-
-            <div class="info-item">
-              <div class="info-top">
-                <strong data-i18n="ip.degTitle">B.Sc. Electrical &amp; Electronics Engineering</strong>
-                <span class="info-date">2022 – 2027</span>
-              </div>
-              <p class="info-sub">Eskişehir Osmangazi University · <span data-i18n="ip.gpa">Expected June 2027 · GPA 2.91 / 4.00</span></p>
-            </div>
+            <h3 class="sub-heading" data-i18n="bg.ipPub">Intellectual Property &amp; Publication</h3>
 
             <div class="info-item">
               <div class="info-top">
@@ -426,7 +434,7 @@
           </div>
 
           <div class="bg-col">
-            <h3 class="sub-heading" data-i18n="bg.certs">Courses &amp; Certificates</h3>
+            <h3 class="sub-heading" data-i18n="bg.courses">Courses &amp; Training</h3>
 
             <div class="info-item">
               <div class="info-top">
@@ -492,12 +500,13 @@
               >View certificate ↗</button>
             </div>
 
+            <h3 class="sub-heading sub-heading-gap" data-i18n="bg.compCert">Competition Recognition</h3>
             <div class="info-item">
               <div class="info-top">
                 <strong>Shell Eco-marathon Poland 2026 — Result Certificate</strong>
                 <span class="info-date">Jun 2026</span>
               </div>
-              <p class="info-sub" data-i18n="ip.shellSub">Competition Recognition · 37.86 km/kWh, 25th Place (Prototype Battery-Electric)</p>
+              <p class="info-sub" data-i18n="ip.shellSub">37.86 km/kWh · 25th Place (Prototype Battery-Electric)</p>
               <button
                 type="button"
                 class="text-link"
@@ -582,6 +591,6 @@
     </figure>
   </div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>

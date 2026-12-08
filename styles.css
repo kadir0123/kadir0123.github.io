@@ -672,6 +672,31 @@ button {
   color: var(--text-secondary);
 }
 
+.edu-block {
+  margin-bottom: 36px;
+}
+
+.edu-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+}
+
+.edu-courses {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.edu-courses-label {
+  font-weight: 600;
+  color: var(--text);
+  margin-right: 6px;
+}
+
 .bg-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -679,12 +704,16 @@ button {
 }
 
 .sub-heading {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
   font-size: 0.82rem;
   font-family: var(--font-mono);
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--text-muted);
+}
+
+.sub-heading-gap {
+  margin-top: 28px;
 }
 
 .info-item {

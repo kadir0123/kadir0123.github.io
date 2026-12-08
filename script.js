@@ -87,8 +87,10 @@
       "exp.r5Desc": "Diagnosed mechanical and electrical faults on shop-floor equipment and logged recurring issues to aid maintenance.",
 
       "bg.title": "Skills, Education & Credentials",
-      "bg.eduIp": "Education, IP & Publication",
-      "bg.certs": "Courses & Certificates",
+      "bg.edu": "Education",
+      "bg.ipPub": "Intellectual Property & Publication",
+      "bg.courses": "Courses & Training",
+      "bg.compCert": "Competition Recognition",
       "skills.d1": "Embedded & Cloud",
       "skills.d2": "Power Electronics",
       "skills.d3": "Motor Control",
@@ -96,6 +98,9 @@
 
       "ip.degTitle": "B.Sc. Electrical & Electronics Engineering",
       "ip.gpa": "Expected June 2027 · GPA 2.91 / 4.00",
+      "ip.courseLabel": "Core Coursework:",
+      "ip.courses":
+        "Power Electronics & Switching Converters · Electrical Machines & Industrial Drives · Microcontrollers & Embedded C · Digital Control Systems & Circuit Analysis",
       "ip.umTitle": "Registered Utility Model — TR 2025 000143 Y",
       "ip.umDesc": "Energy-Generating Wheel System · TÜRKPATENT (ESOGÜ)",
       "ip.patTitle": "Patent Application — Tire-Integrated Piezo Sensing",
@@ -104,7 +109,7 @@
       "ip.pubDesc": "Comparative literature review on conversion efficiency, Curie temperature, and environmental impact.",
       "ip.t2Date": "Apr 2026 – Present",
       "ip.t2Sub": "Esas Social / Berlitz · Selected among ~5,000 applicants",
-      "ip.shellSub": "Competition Recognition · 37.86 km/kWh, 25th Place (Prototype Battery-Electric)",
+      "ip.shellSub": "37.86 km/kWh · 25th Place (Prototype Battery-Electric)",
 
       "btn.viewCert": "View certificate ↗",
       "btn.viewFiling": "View filing receipt ↗",
@@ -207,8 +212,10 @@
       "exp.r5Desc": "Üretim sahası ekipmanlarındaki mekanik ve elektriksel arızaları teşhis ettim ve tekrarlayan sorunları kayıt altına aldım.",
 
       "bg.title": "Yetkinlikler, Eğitim & Belgeler",
-      "bg.eduIp": "Eğitim, Fikri Mülkiyet & Yayın",
-      "bg.certs": "Eğitimler & Sertifikalar",
+      "bg.edu": "Eğitim",
+      "bg.ipPub": "Fikri Mülkiyet & Yayın",
+      "bg.courses": "Kurslar & Eğitimler",
+      "bg.compCert": "Yarışma Derecesi",
       "skills.d1": "Gömülü & Bulut",
       "skills.d2": "Güç Elektroniği",
       "skills.d3": "Motor Kontrol",
@@ -216,6 +223,9 @@
 
       "ip.degTitle": "Elektrik-Elektronik Mühendisliği Lisans",
       "ip.gpa": "Beklenen Mezuniyet Haziran 2027 · GNO 2.91 / 4.00",
+      "ip.courseLabel": "Temel Dersler:",
+      "ip.courses":
+        "Güç Elektroniği ve Anahtarlamalı Dönüştürücüler · Elektrik Makinaları ve Sürücüler · Mikrodenetleyiciler ve Gömülü C · Sayısal Kontrol Sistemleri ve Devre Analizi",
       "ip.umTitle": "Tescilli Faydalı Model — TR 2025 000143 Y",
       "ip.umDesc": "Tekerlekler İçin Bir Enerji Üretim Sistemi · TÜRKPATENT (ESOGÜ)",
       "ip.patTitle": "Patent Başvurusu — Lastik İçi Piezo Algılama",
@@ -224,7 +234,7 @@
       "ip.pubDesc": "Kuvars, PZT ve PVDF malzemelerinin verimlilik, Curie sıcaklığı ve çevresel etki karşılaştırması.",
       "ip.t2Date": "Nis 2026 – Günümüz",
       "ip.t2Sub": "Esas Sosyal / Berlitz · ~5.000 aday arasından seçildi",
-      "ip.shellSub": "Yarışma Derecesi · 37.86 km/kWh, 25.'lik (Prototip Batarya-Elektrik)",
+      "ip.shellSub": "37.86 km/kWh · 25.'lik (Prototip Batarya-Elektrik)",
 
       "btn.viewCert": "Belgeyi gör ↗",
       "btn.viewFiling": "Başvuru alındısı ↗",

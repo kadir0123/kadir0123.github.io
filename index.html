@@ -5,10 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kadir Önay — Power Electronics &amp; Embedded Systems</title>
   <meta name="description" content="Kadir Önay — Electrical & Electronics Engineering student specializing in 72 V BLDC motor drives, STM32/ESP32 firmware, PCB design, and industrial PLC automation.">
+
+  <!-- Favicon & Touch Icon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#0f172a">
+
+  <!-- Open Graph / LinkedIn / WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kadir0123.github.io/">
+  <meta property="og:title" content="Kadir Önay — Power Electronics & Embedded Systems">
+  <meta property="og:description" content="72 V / 100 A BLDC motor drives, STM32 & ESP32 firmware, custom PCBs, Shell Eco-marathon Europe (37.86 km/kWh), and patented piezoelectric wheel R&D.">
+  <meta property="og:image" content="https://kadir0123.github.io/assets/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kadir Önay — Power Electronics & Embedded Systems">
+  <meta name="twitter:description" content="72 V / 100 A BLDC motor drives, STM32 & ESP32 firmware, custom PCBs, Shell Eco-marathon Europe, and patented wheel R&D.">
+  <meta name="twitter:image" content="https://kadir0123.github.io/assets/og-card.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
@@ -29,6 +51,12 @@
       </nav>
 
       <div class="header-actions">
+        <a
+          href="assets/Kadir_Onay_Technical_Portfolio.pdf"
+          download="Kadir_Onay_Technical_Portfolio.pdf"
+          class="pill-btn pdf-header-btn"
+          data-i18n="nav.pdf"
+        >PDF ↓</a>
         <button type="button" class="pill-btn lang-btn" id="langToggle" aria-label="Switch language">
           <span data-lang-opt="en" class="is-active">EN</span>
           <span class="divider">/</span>
@@ -55,7 +83,12 @@
 
             <div class="hero-cta">
               <a href="#work" class="btn btn-primary" data-i18n="hero.ctaWork">Explore projects</a>
-              <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Get in touch</a>
+              <a
+                href="assets/Kadir_Onay_Technical_Portfolio.pdf"
+                download="Kadir_Onay_Technical_Portfolio.pdf"
+                class="btn btn-secondary"
+                data-i18n="hero.ctaPdf"
+              >Download Portfolio PDF ↓</a>
             </div>
 
             <div class="hero-links">
@@ -72,8 +105,8 @@
                 src="assets/images/silesia-inspection.jpg"
                 alt="Kadir Önay at Silesia Ring, Poland after passing Shell Eco-marathon Europe 2026 technical inspection"
                 class="zoomable-img"
-                data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026."
-                data-caption-tr="Silesia Ring, Polonya'da teknik kontrol geçildi — Shell Eco-marathon Europe 2026."
+                data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026 (37.86 km/kWh, 25th place)."
+                data-caption-tr="Silesia Ring, Polonya'da teknik kontrol geçildi — Shell Eco-marathon Europe 2026 (37.86 km/kWh, 25.'lik)."
               >
               <figcaption data-i18n="hero.capTrack">Silesia Ring, Poland · Shell Eco-marathon '26</figcaption>
             </figure>
@@ -83,8 +116,8 @@
                 src="assets/images/ev-pcb-top.png"
                 alt="72 V / 100 A 3-phase BLDC motor driver PCB 3D render designed by Kadir Önay"
                 class="zoomable-img"
-                data-caption-en="72 V / 100 A 3-Phase BLDC Motor Driver PCB — STM32F103C8T6, flyback SMPS, and FOC sensing."
-                data-caption-tr="72 V / 100 A 3 Fazlı BLDC Motor Sürücü PCB — STM32F103C8T6, flyback SMPS ve FOC algılama."
+                data-caption-en="72 V / 100 A 3-Phase BLDC Motor Driver PCB — STM32F103C8T6, flyback SMPS, AMC3302 isolated shunts, and CAN bus."
+                data-caption-tr="72 V / 100 A 3 Fazlı BLDC Motor Sürücü PCB — STM32F103C8T6, flyback SMPS, AMC3302 izoleli şönt ve CAN hattı."
               >
               <figcaption data-i18n="hero.capPcb">72 V / 100 A BLDC Inverter PCB</figcaption>
             </figure>
@@ -98,12 +131,12 @@
             <span class="hl-label" data-i18n="hl.bldc">Custom 3-phase BLDC driver, 20 kHz FOC</span>
           </div>
           <div class="highlight-card">
-            <span class="hl-value" data-i18n="hl.teknoVal">3rd Place</span>
-            <span class="hl-label" data-i18n="hl.teknoDesc">Teknofest 2025 Efficiency Challenge EV</span>
+            <span class="hl-value">37.86 km/kWh</span>
+            <span class="hl-label" data-i18n="hl.shellDesc">Shell Eco-marathon '26 · 25th Place, Poland</span>
           </div>
           <div class="highlight-card">
-            <span class="hl-value" data-i18n="hl.shellVal">134 Teams</span>
-            <span class="hl-label" data-i18n="hl.shellDesc">Shell Eco-marathon '26 track finish, Poland</span>
+            <span class="hl-value" data-i18n="hl.teknoVal">3rd Place</span>
+            <span class="hl-label" data-i18n="hl.teknoDesc">Teknofest 2025 Efficiency Challenge EV</span>
           </div>
           <div class="highlight-card">
             <span class="hl-value">1 + 1 IP</span>
@@ -130,17 +163,18 @@
           </div>
         </div>
 
-        <!-- FEATURED 1: EV Motor Driver with Interactive Top/Bottom PCB Flip -->
+        <!-- FEATURED 1: EV Motor Driver with Interactive Top / Bottom / Schematic Switcher -->
         <article class="featured-card project-item" data-category="power embedded">
           <div class="featured-media pcb-stage">
             <div class="media-toolbar">
               <span class="media-badge" id="pcbLayerLabel" data-i18n="p1.topLabel">Top Layer · STM32F103 &amp; Flyback SMPS</span>
-              <div class="segmented-switch" role="group" aria-label="Switch PCB layer">
-                <button type="button" class="seg-btn is-active" data-pcb-view="top" data-i18n="p1.btnTop">Top Layer</button>
-                <button type="button" class="seg-btn" data-pcb-view="bottom" data-i18n="p1.btnBottom">Bottom Layer</button>
+              <div class="segmented-switch" role="group" aria-label="Switch PCB view">
+                <button type="button" class="seg-btn is-active" data-pcb-view="top" data-i18n="p1.btnTop">Top</button>
+                <button type="button" class="seg-btn" data-pcb-view="bottom" data-i18n="p1.btnBottom">Bottom</button>
+                <button type="button" class="seg-btn" data-pcb-view="schematic" data-i18n="p1.btnSchematic">Schematic</button>
               </div>
             </div>
-            <div class="pcb-frame">
+            <div class="pcb-frame" id="pcbFrame">
               <img
                 id="pcbImage"
                 src="assets/images/ev-pcb-top.png"
@@ -160,47 +194,92 @@
             </div>
             <h3 class="card-title-lg" data-i18n="p1.title">72 V / 100 A 3-Phase BLDC Motor Driver</h3>
             <p class="card-desc" data-i18n="p1.desc">
-              Designed a custom 3-phase electric vehicle inverter PCB and bare-metal C control firmware from scratch. Combines an IRF4668 MOSFET bridge and heavy-copper power busbars with a flyback isolated SMPS, isolated per-phase shunt sensing for Field-Oriented Control (FOC), and an ACS770 DC bus sensor for fault protection.
+              Designed a custom 3-phase electric vehicle inverter PCB, full schematic, and bare-metal C control firmware from scratch. Combines an IRF4668 MOSFET bridge and heavy-copper power busbars with a flyback isolated SMPS, AMC3302 isolated per-phase shunt sensing for FOC, opto-isolated Hall inputs, MCP2551 CAN, and ACS770 DC bus protection.
             </p>
 
             <div class="spec-chips">
               <span>72 V nom / 84 V max</span>
-              <span>100 A peak</span>
-              <span>20 kHz PWM</span>
+              <span>100 A peak · 20 kHz</span>
               <span>IRF4668 MOSFET</span>
               <span>STM32F103C8T6</span>
-              <span>FOC + ACS770</span>
+              <span>AMC3302 FOC Sense</span>
+              <span>ACS770 + MCP2551</span>
             </div>
 
             <div class="card-footer">
               <button type="button" class="link-action" data-open-project="ev-driver" data-i18n="btn.details">
-                Read technical breakdown →
+                Technical breakdown &amp; design notes →
               </button>
             </div>
           </div>
         </article>
 
-        <!-- FEATURED 2: Track Validation (Silesia Ring & Teknofest) -->
+        <!-- FEATURED 2: Track Validation with Shell Poland / Teknofest / Certificate Tabs -->
         <article class="featured-card featured-reverse project-item" data-category="power">
-          <div class="featured-media track-gallery">
-            <figure class="track-photo">
+          <div class="featured-media comp-stage">
+            <div class="media-toolbar media-toolbar-comp">
+              <span class="media-badge-light" id="compViewLabel" data-i18n="p2.shellLabel">Silesia Ring, Poland · 37.86 km/kWh</span>
+              <div class="segmented-switch segmented-light" role="group" aria-label="Switch competition gallery">
+                <button type="button" class="seg-btn is-active" data-comp-view="shell" data-i18n="p2.btnShell">Shell '26</button>
+                <button type="button" class="seg-btn" data-comp-view="teknofest" data-i18n="p2.btnTekno">Teknofest '25</button>
+                <button type="button" class="seg-btn" data-comp-view="cert" data-i18n="p2.btnCert">Certificate</button>
+              </div>
+            </div>
+
+            <!-- Panel 1: Shell Poland Pair -->
+            <div class="track-gallery" data-comp-panel="shell">
+              <figure class="track-photo">
+                <img
+                  src="assets/images/silesia-inspection.jpg"
+                  alt="Passed technical inspection at Silesia Ring, Poland"
+                  class="zoomable-img"
+                  data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026."
+                  data-caption-tr="Silesia Ring, Polonya teknik kontrolü geçildi — Shell Eco-marathon Europe 2026."
+                >
+              </figure>
+              <figure class="track-photo">
+                <img
+                  src="assets/images/silesia-track.jpg"
+                  alt="Official track run at Shell Eco-marathon Europe 2026"
+                  class="zoomable-img"
+                  data-caption-en="Official track run on Silesia Ring during Shell Eco-marathon Europe 2026 (37.86 km/kWh)."
+                  data-caption-tr="Shell Eco-marathon Europe 2026 sırasında Silesia Ring resmi pist sürüşü (37.86 km/kWh)."
+                >
+              </figure>
+            </div>
+
+            <!-- Panel 2: Teknofest Pair -->
+            <div class="track-gallery" data-comp-panel="teknofest" hidden>
+              <figure class="track-photo track-photo-center">
+                <img
+                  src="assets/images/teknofest-ev.jpg"
+                  alt="Kadir Önay with Mavera EV at Teknofest 2025 Efficiency Challenge"
+                  class="zoomable-img"
+                  data-caption-en="Teknofest 2025 Efficiency Challenge (TÜBİTAK Gebze) — 3rd Place Nationally & Visual Design Award (50,000 TL)."
+                  data-caption-tr="Teknofest 2025 Efficiency Challenge (TÜBİTAK Gebze) — Türkiye 3.'lüğü ve Görsel Tasarım Ödülü (50.000 TL)."
+                >
+              </figure>
+              <figure class="track-photo track-photo-center">
+                <img
+                  src="assets/images/teknofest-team.jpg"
+                  alt="Mavera Technology Team on stage at Teknofest 2025"
+                  class="zoomable-img"
+                  data-caption-en="Mavera Technology Team receiving award on stage at Teknofest 2025 Efficiency Challenge."
+                  data-caption-tr="Mavera Teknoloji Takımı, Teknofest 2025 Efficiency Challenge ödül sahnesinde."
+                >
+              </figure>
+            </div>
+
+            <!-- Panel 3: Shell Official Certificate -->
+            <div class="cert-stage" data-comp-panel="cert" hidden>
               <img
-                src="assets/images/silesia-inspection.jpg"
-                alt="Passed technical inspection at Silesia Ring, Poland"
+                src="assets/images/cert-shell.jpg"
+                alt="Shell Eco-marathon Poland 2026 Certificate of Results — 37.86 km/kWh, 25th place"
                 class="zoomable-img"
-                data-caption-en="Technical inspection passed at Silesia Ring, Poland — Shell Eco-marathon Europe 2026."
-                data-caption-tr="Silesia Ring, Polonya teknik kontrolü geçildi — Shell Eco-marathon Europe 2026."
+                data-caption-en="Shell Eco-marathon Poland 2026 Official Certificate of Results: 37.86 km/kWh, 25th place in Prototype Battery-Electric (June 28, 2026)."
+                data-caption-tr="Shell Eco-marathon Polonya 2026 Resmi Sonuç Sertifikası: 37.86 km/kWh, Prototip Batarya-Elektrik kategorisinde 25.'lik (28 Haziran 2026)."
               >
-            </figure>
-            <figure class="track-photo">
-              <img
-                src="assets/images/silesia-track.jpg"
-                alt="Official track run at Shell Eco-marathon Europe 2026"
-                class="zoomable-img"
-                data-caption-en="Official track run on Silesia Ring during Shell Eco-marathon Europe 2026."
-                data-caption-tr="Shell Eco-marathon Europe 2026 sırasında Silesia Ring resmi pist sürüşü."
-              >
-            </figure>
+            </div>
           </div>
 
           <div class="featured-content">
@@ -211,23 +290,23 @@
             </div>
             <h3 class="card-title-lg" data-i18n="p2.title">Competition Validation: Teknofest &amp; Silesia Ring</h3>
             <p class="card-desc" data-i18n="p2.desc">
-              Validated our custom STM32F103C8T6 motor driver and closed-loop firmware under international scrutineering and race conditions. Placed 3rd nationally at Teknofest 2025 Efficiency Challenge, then passed full safety inspection and completed the track at Silesia Ring, Poland among 134 teams from 28 countries—the only Turkish team to complete the track in 2026.
+              Validated our custom STM32F103C8T6 motor driver and closed-loop firmware under international scrutineering and race conditions. Placed 3rd nationally at Teknofest 2025 Efficiency Challenge, then passed full technical inspection at Silesia Ring, Poland—recording 37.86 km/kWh (25th place in Prototype Battery-Electric) as the only Turkish team to finish the track among 134 teams from 28 countries.
             </p>
 
             <div class="mini-facts">
               <div>
                 <strong data-i18n="p2.f1Title">Teknofest 2025</strong>
-                <span data-i18n="p2.f1Desc">3rd Place Nationally (EV Efficiency Challenge)</span>
+                <span data-i18n="p2.f1Desc">3rd Place Nationally · Visual Design Award</span>
               </div>
               <div>
                 <strong data-i18n="p2.f2Title">Shell Eco-marathon '26</strong>
-                <span data-i18n="p2.f2Desc">Track finished · 134 teams, 28 countries</span>
+                <span data-i18n="p2.f2Desc">37.86 km/kWh · 25th Place · 134 teams</span>
               </div>
             </div>
 
             <div class="card-footer">
               <button type="button" class="link-action" data-open-project="competition" data-i18n="btn.protocol">
-                Bench &amp; scrutineering protocol →
+                Bench, scrutineering &amp; field notes →
               </button>
             </div>
           </div>
@@ -236,16 +315,27 @@
         <!-- 2-Column Showcase Grid for Projects 3, 4, 5, 6 -->
         <div class="projects-grid">
 
-          <!-- Project 3: QR Access Control -->
+          <!-- Project 3: QR Access Control (Real Copper PCB / Breadboard / Schematic Switcher) -->
           <article class="project-card project-item" data-category="embedded">
-            <div class="card-media media-diagram">
-              <img
-                src="assets/images/qr-access-diagram.png"
-                alt="ESP32 QR Access Control hardware and 7-module firmware block diagram"
-                class="zoomable-img"
-                data-caption-en="ESP32 QR Access Control System: GM65 UART reader, 7-module C/C++ firmware, offline RTC flash queue, MQTT ACK, and OTA."
-                data-caption-tr="ESP32 QR Geçiş Kontrol Sistemi: GM65 UART okuyucu, 7 modüllü C/C++ yazılım, çevrimdışı RTC kayıt, MQTT ACK ve OTA."
-              >
+            <div class="card-media media-docs">
+              <div class="media-toolbar media-toolbar-light">
+                <span class="media-badge-light" id="qrViewLabel" data-i18n="p3.pcbLabel">In-House Etched PCB · V1.0.5</span>
+                <div class="segmented-switch segmented-light" role="group" aria-label="Switch QR Access hardware view">
+                  <button type="button" class="seg-btn is-active" data-qr-view="pcb" data-i18n="p3.btnPcb">PCB</button>
+                  <button type="button" class="seg-btn" data-qr-view="bench" data-i18n="p3.btnBench">Bench</button>
+                  <button type="button" class="seg-btn" data-qr-view="schematic" data-i18n="p3.btnSchem">Schematic</button>
+                </div>
+              </div>
+              <div class="doc-frame doc-frame-fill" id="qrFrame">
+                <img
+                  id="qrImage"
+                  src="assets/images/qr-pcb-copper.jpg"
+                  alt="In-house toner/acetone etched copper PCB for ÇözümTR QR Reader Card V1.0.5 designed by Kadir Önay"
+                  class="zoomable-img"
+                  data-caption-en="In-house etched copper board (toner/acetone transfer): COZUMTR QR Reader Card V1.0.5 designed by Kadir Önay, with 0.15–2.00 mm trace-width test strips."
+                  data-caption-tr="Şirket içi toner/aseton transferi ile üretilen bakır kart: COZUMTR QR Reader Card V1.0.5 (Kadir Önay), 0.15–2.00 mm yol genişliği test şeritleriyle."
+                >
+              </div>
             </div>
             <div class="card-body">
               <div class="card-meta">
@@ -255,18 +345,18 @@
               </div>
               <h3 class="card-title" data-i18n="p3.title">Standalone ESP32 QR Access Control Unit</h3>
               <p class="card-desc" data-i18n="p3.desc">
-                Converted an existing QR prototype into a standalone ESP32 access controller during a 20-day internship. Covered schematic capture, PCB layout, in-house toner/acetone board fabrication, and a 7-module C/C++ firmware architecture with encrypted QR verification, offline flash buffering, MQTT ACK, and OTA updates.
+                Converted an existing QR prototype into a standalone ESP32 access controller during a 20-day internship. Built from breadboard test with electric door strike and transformer to full schematic (LM2596, AMS1117, DS3231KM, GM65), in-house toner/acetone etched PCB, and 7-module C/C++ firmware with offline flash buffering, MQTT ACK, and OTA.
               </p>
               <div class="spec-chips">
                 <span>ESP32</span>
                 <span>GM65 UART</span>
-                <span>MQTT ACK</span>
-                <span>HW RTC + NTP</span>
-                <span>OTA</span>
+                <span>DS3231 RTC</span>
+                <span>MQTT ACK · OTA</span>
+                <span data-i18n="p3.chipPcb">In-House PCB</span>
               </div>
               <div class="card-footer">
                 <button type="button" class="link-action" data-open-project="qr-access" data-i18n="btn.details">
-                  Read technical breakdown →
+                  Technical breakdown &amp; design notes →
                 </button>
               </div>
             </div>
@@ -310,7 +400,7 @@
               </div>
               <div class="card-footer">
                 <button type="button" class="link-action" data-open-project="piezo-wheels" data-i18n="btn.details">
-                  Read technical breakdown →
+                  Technical breakdown &amp; design notes →
                 </button>
               </div>
             </div>
@@ -345,7 +435,7 @@
               </div>
               <div class="card-footer card-footer-split">
                 <button type="button" class="link-action" data-open-project="piaroute" data-i18n="btn.details">
-                  Read technical breakdown →
+                  Technical breakdown &amp; design notes →
                 </button>
                 <a href="https://piaroute.com/waitlist" target="_blank" rel="noopener noreferrer" class="link-external">
                   piaroute.com ↗
@@ -384,7 +474,7 @@
               </div>
               <div class="card-footer">
                 <button type="button" class="link-action" data-open-project="accident-prevention" data-i18n="btn.details">
-                  Read technical breakdown →
+                  Technical breakdown &amp; design notes →
                 </button>
               </div>
             </div>
@@ -416,6 +506,24 @@
               <p data-i18n="exp.r1Desc">
                 Converted a QR prototype into a standalone ESP32 access control unit; redesigned hardware/PCB in-house and built 7-module C/C++ firmware with MQTT ACK, RTC-NTP sync, offline flash buffering, and OTA updates.
               </p>
+              <div class="proof-links">
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/qr-pcb-copper.jpg"
+                  data-caption-en="In-house etched copper PCB — ÇözümTR QR Reader Card V1.0.5 designed by Kadir Önay."
+                  data-caption-tr="Şirket içinde üretilen bakır PCB — ÇözümTR QR Reader Card V1.0.5 (Kadir Önay)."
+                  data-i18n="exp.p1Pcb"
+                >Etched PCB Photo ↗</button>
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/qr-breadboard.jpg"
+                  data-caption-en="Live bench test: ESP32, GM65 QR reader, DS3231 RTC, relay module, transformer, and electric door lock."
+                  data-caption-tr="Canlı tezgah testi: ESP32, GM65 QR okuyucu, DS3231 RTC, röle, zil trafosu ve elektrikli kapı kilidi."
+                  data-i18n="exp.p1Bench"
+                >Bench Setup ↗</button>
+              </div>
             </div>
           </article>
 
@@ -429,6 +537,24 @@
               <p data-i18n="exp.r2Desc">
                 Commissioned electrical panels and PLC automation for 20+ production machines (synchronous, asynchronous, and servo drives); built MOSFET/TRIAC test circuits and reduced average MTTR by ~5%.
               </p>
+              <div class="proof-links">
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/bellona-factory.jpg"
+                  data-caption-en="Production floor at Bellona Mobilya A.Ş. during electrical & PLC automation internship."
+                  data-caption-tr="Bellona Mobilya A.Ş. üretim sahası — elektrik panosu ve PLC otomasyon stajı."
+                  data-i18n="exp.p2Floor"
+                >Production Floor ↗</button>
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/inverter-teardown.jpg"
+                  data-caption-en="Industrial motor drive / power stage fault diagnosis and MOSFET bridge teardown on the repair bench."
+                  data-caption-tr="Onarım tezgahında endüstriyel motor sürücü / güç katı arıza tespiti ve MOSFET köprüsü incelemesi."
+                  data-i18n="exp.p2Bench"
+                >Drive Fault Teardown ↗</button>
+              </div>
             </div>
           </article>
 
@@ -474,7 +600,7 @@
       </div>
     </section>
 
-    <!-- Skills & Engineering Workflow -->
+    <!-- Skills -->
     <section id="skills" class="section section-tinted">
       <div class="container">
         <div class="section-header">
@@ -494,7 +620,7 @@
               <span>ESP32</span>
               <span>ATmega2560</span>
               <span>C / C++</span>
-              <span>CAN Bus</span>
+              <span>CAN Bus (MCP2551)</span>
               <span>UART / SPI / I2C</span>
               <span>PWM &amp; ADC/DAC</span>
               <span>MQTT &amp; OTA</span>
@@ -507,9 +633,9 @@
             <p class="skill-desc" data-i18n="skills.d2Desc">High-current switching stages, galvanic isolation, and precision current measurement.</p>
             <div class="skill-tags">
               <span>IRF4668 MOSFETs</span>
-              <span>Gate Drivers</span>
+              <span>Isolated Gate Drivers</span>
               <span>Flyback Isolated SMPS</span>
-              <span>Isolated Shunt Sensing</span>
+              <span>AMC3302 Shunt Sense</span>
               <span>ACS770 Current Sensor</span>
               <span>DC-DC Converters</span>
               <span>TRIAC Switching</span>
@@ -525,7 +651,7 @@
               <span>Field-Oriented Control (FOC)</span>
               <span>PID Control</span>
               <span>Indep. &amp; Compl. PWM</span>
-              <span>Hall &amp; Encoder Feedback</span>
+              <span>Opto-Isolated Hall &amp; Encoder</span>
               <span>Dead-Time &amp; OCP Tuning</span>
             </div>
           </div>
@@ -537,11 +663,11 @@
               <span>Altium Designer</span>
               <span>EasyEDA</span>
               <span>KiCad</span>
+              <span>In-House PCB Etching</span>
               <span>AutoCAD &amp; DeskCNC</span>
               <span>SolidWorks</span>
               <span>PLC &amp; HMI</span>
               <span>Servo / Sync / Async Drives</span>
-              <span>Fault Diagnosis</span>
             </div>
           </div>
         </div>
@@ -567,12 +693,32 @@
               <span class="cred-tag">TR 2025 000143 Y</span>
               <h4 data-i18n="ip.umTitle">Registered Utility Model — Energy-Generating Wheel System</h4>
               <p data-i18n="ip.umDesc">Issued by TÜRKPATENT on September 21, 2026 (Eskişehir Osmangazi University).</p>
+              <div class="proof-links">
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/utility-model.jpg"
+                  data-caption-en="TÜRKPATENT Utility Model Certificate No: TR 2025 000143 Y (Issued September 21, 2026)."
+                  data-caption-tr="TÜRKPATENT Faydalı Model Belgesi No: TR 2025 000143 Y (21 Eylül 2026)."
+                  data-i18n="btn.viewCert"
+                >View Certificate ↗</button>
+              </div>
             </div>
 
             <div class="cred-card">
               <span class="cred-tag" data-i18n="ip.patTag">Patent Application · Nov 2026</span>
               <h4 data-i18n="ip.patTitle">Tire-Integrated Piezoelectric Energy Generation &amp; Road Anomaly Detection</h4>
               <p data-i18n="ip.patDesc">Filed via ePATS on November 23, 2026 covering tire-embedded harvesting and ADC-based road anomaly detection.</p>
+              <div class="proof-links">
+                <button
+                  type="button"
+                  class="proof-btn"
+                  data-lightbox-src="assets/images/patent-receipt.png"
+                  data-caption-en="ePATS Patent Application Receipt (Filed November 23, 2026)."
+                  data-caption-tr="ePATS Patent Başvuru Alındısı (23 Kasım 2026)."
+                  data-i18n="btn.viewFiling"
+                >View Filing Receipt ↗</button>
+              </div>
             </div>
 
             <div class="cred-card">
@@ -599,15 +745,62 @@
               </div>
             </div>
 
-            <h3 class="cred-heading mt-md" data-i18n="ip.subTrain">Courses &amp; Programs</h3>
+            <h3 class="cred-heading mt-md" data-i18n="ip.subTrain">Certificates &amp; Training Programs</h3>
             <div class="program-list">
+              <div class="program-row">
+                <div>
+                  <strong>Shell Eco-marathon Poland 2026 — 37.86 km/kWh (25th Place)</strong>
+                  <span>Prototype Battery-Electric · Mavera Technology Team</span>
+                </div>
+                <div class="program-right">
+                  <span class="program-date">Jun 2026</span>
+                  <button
+                    type="button"
+                    class="proof-btn proof-btn-sm"
+                    data-lightbox-src="assets/images/cert-shell.jpg"
+                    data-caption-en="Shell Eco-marathon Poland 2026 Official Certificate of Results — 37.86 km/kWh, 25th place."
+                    data-caption-tr="Shell Eco-marathon Polonya 2026 Resmi Sonuç Sertifikası — 37.86 km/kWh, 25.'lik."
+                    data-i18n="btn.certShort"
+                  >Certificate ↗</button>
+                </div>
+              </div>
+
               <div class="program-row">
                 <div>
                   <strong>TEI Aviation Engines School (6th Term)</strong>
                   <span>TEI - TUSAŞ Motor Sanayii A.Ş.</span>
                 </div>
-                <span class="program-date">Jan – Jun 2026</span>
+                <div class="program-right">
+                  <span class="program-date">Jan – Jun 2026</span>
+                  <button
+                    type="button"
+                    class="proof-btn proof-btn-sm"
+                    data-lightbox-src="assets/images/cert-tei.jpg"
+                    data-caption-en="TEI Aviation Engines School (6th Term) Participation Certificate — Kadir Önay."
+                    data-caption-tr="TEI Havacılık Motorları Okulu 6. Dönem Katılım Belgesi — Kadir Önay."
+                    data-i18n="btn.certShort"
+                  >Certificate ↗</button>
+                </div>
               </div>
+
+              <div class="program-row">
+                <div>
+                  <strong>Applications of AI for Predictive Maintenance</strong>
+                  <span>NVIDIA Deep Learning Institute</span>
+                </div>
+                <div class="program-right">
+                  <span class="program-date">Feb 2025</span>
+                  <button
+                    type="button"
+                    class="proof-btn proof-btn-sm"
+                    data-lightbox-src="assets/images/cert-nvidia.png"
+                    data-caption-en="NVIDIA DLI Certificate of Competency — Applications of AI for Predictive Maintenance (ID: GyOrhXkqSkCJAag-aDpEKw)."
+                    data-caption-tr="NVIDIA DLI Yetkinlik Sertifikası — Applications of AI for Predictive Maintenance (ID: GyOrhXkqSkCJAag-aDpEKw)."
+                    data-i18n="btn.certShort"
+                  >Certificate ↗</button>
+                </div>
+              </div>
+
               <div class="program-row">
                 <div>
                   <strong>English Opportunity Program (6th Term)</strong>
@@ -615,13 +808,7 @@
                 </div>
                 <span class="program-date" data-i18n="ip.t2Date">Apr 2026 – Present</span>
               </div>
-              <div class="program-row">
-                <div>
-                  <strong>Applications of AI for Predictive Maintenance</strong>
-                  <span>NVIDIA Deep Learning Institute</span>
-                </div>
-                <span class="program-date">2025</span>
-              </div>
+
               <div class="program-row">
                 <div>
                   <strong>Digitalization for Entrepreneurs (Enhancer)</strong>
@@ -645,6 +832,14 @@
             <p class="contact-lead" data-i18n="contact.lead">
               Open to internships, R&amp;D collaborations, and engineering roles in power electronics, motor drives, and embedded systems.
             </p>
+            <div class="contact-pdf">
+              <a
+                href="assets/Kadir_Onay_Technical_Portfolio.pdf"
+                download="Kadir_Onay_Technical_Portfolio.pdf"
+                class="btn btn-secondary"
+                data-i18n="hero.ctaPdf"
+              >Download Portfolio PDF ↓</a>
+            </div>
           </div>
 
           <div class="contact-methods">
@@ -699,6 +894,6 @@
     </figure>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

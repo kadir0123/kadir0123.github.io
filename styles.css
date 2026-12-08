@@ -227,6 +227,18 @@ img {
   font-size: 15px;
 }
 
+.pdf-header-btn {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.pdf-header-btn:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
 /* ==========================================================================
    Hero
    ========================================================================== */
@@ -712,10 +724,33 @@ img {
   background: #787878;
 }
 
+.pcb-frame.is-schematic {
+  background: #ffffff;
+  padding: 10px;
+}
+
 .pcb-frame img {
   width: 100%;
   max-height: 310px;
   object-fit: cover;
+}
+
+.pcb-frame.is-schematic img {
+  object-fit: contain;
+}
+
+/* Competition Multi-Tab Showcase */
+.comp-stage {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-subtle);
+}
+
+.media-toolbar-comp {
+  padding: 12px 16px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
 }
 
 /* Track Photo Pair */
@@ -724,7 +759,8 @@ img {
   grid-template-columns: 1fr 1fr;
   gap: 4px;
   background: var(--bg-tinted);
-  min-height: 380px;
+  flex: 1;
+  min-height: 350px;
 }
 
 .track-photo {
@@ -744,8 +780,31 @@ img {
   object-position: 26% center;
 }
 
+.track-photo-center img,
+.track-photo-center:first-child img {
+  object-position: center 45%;
+}
+
 .track-photo:hover img {
   transform: scale(1.03);
+}
+
+.cert-stage {
+  flex: 1;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--surface-subtle);
+}
+
+.cert-stage img {
+  max-height: 340px;
+  max-width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
 }
 
 /* 2-Column Project Cards Grid */
@@ -848,6 +907,8 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
 }
 
 .doc-frame img {
@@ -856,6 +917,22 @@ img {
   object-fit: contain;
   border-radius: 6px;
   box-shadow: var(--shadow-sm);
+}
+
+.doc-frame-fill img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.doc-frame-fill.is-schematic {
+  background: #ffffff;
+  padding: 8px;
+}
+
+.doc-frame-fill.is-schematic img {
+  object-fit: contain;
 }
 
 .card-body {
@@ -922,6 +999,50 @@ img {
   line-height: 1.65;
   color: var(--ink-secondary);
   max-width: 72ch;
+}
+
+/* Proof / Certificate Quick-View Pills */
+.proof-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.proof-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.proof-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.proof-btn-sm {
+  padding: 3px 9px;
+  font-size: 12px;
+}
+
+.program-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.contact-pdf {
+  margin-top: 22px;
 }
 
 /* ==========================================================================
@@ -1288,6 +1409,47 @@ img {
 .drawer-specs dd {
   margin: 0;
   color: var(--ink);
+}
+
+/* Engineering Notes / Design Trade-offs Callout inside Drawer */
+.drawer-notes-box {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: var(--bg-tinted);
+  border: 1px solid var(--border);
+}
+
+.drawer-notes-box h3 {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent);
+}
+
+.tradeoff-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tradeoff-list li {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink-secondary);
+}
+
+.tradeoff-list strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 2px;
 }
 
 /* ==========================================================================
